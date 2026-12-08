@@ -1,0 +1,329 @@
+/* ==========================================================================
+   DNA CARELINKS — BASE STYLES, TYPOGRAPHY, GRAIN, ACCESSIBILITY
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root,
+html,
+html.lenis {
+  width: 100%;
+  font-size: 16px;
+  scroll-behavior: auto !important; /* Override Bootstrap 5.3 :root { scroll-behavior: smooth } for Lenis */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  width: 100%;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.65;
+  color: var(--ink);
+  background-color: var(--paper);
+  overflow-x: clip;
+  position: relative;
+}
+
+/* Override Bootstrap defaults cleanly */
+body.has-custom-cursor a,
+body.has-custom-cursor button,
+body.has-custom-cursor [role="button"],
+body.has-custom-cursor input[type="range"],
+body.has-custom-cursor label {
+  cursor: none;
+}
+
+/* Subtle 3% Film-Grain Overlay (GPU-promoted once for fast scrolling) */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-grain);
+  pointer-events: none;
+  opacity: 0.03;
+  transform: translateZ(0);
+  will-change: transform;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='1' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 160px 160px;
+}
+
+/* Skip Link */
+.skip-link {
+  position: fixed;
+  top: -120px;
+  left: 1rem;
+  z-index: var(--z-skip);
+  padding: 0.75rem 1.25rem;
+  background: var(--coral);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-radius: var(--radius-xs);
+  text-decoration: none;
+  transition: top var(--t-fast) var(--ease-out-expo);
+}
+.skip-link:focus {
+  top: 1rem;
+  outline: 2px solid var(--aqua);
+  outline-offset: 2px;
+}
+
+/* Visible Keyboard Focus States */
+:focus-visible {
+  outline: 2px solid var(--on-surface-focus, var(--aqua));
+  outline-offset: 3px;
+}
+
+/* Typography Hierarchy */
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  margin-top: 0;
+}
+
+h1, .display-headline {
+  font-size: var(--text-display);
+  line-height: 1.04;
+}
+
+h2, .section-headline {
+  font-size: var(--text-h2);
+  line-height: 1.08;
+}
+
+h3, .sub-headline {
+  font-size: var(--text-h3);
+  line-height: 1.16;
+}
+
+h4 {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--text-h4);
+  line-height: 1.32;
+}
+
+.small, small {
+  font-size: var(--text-sm);
+  line-height: 1.58;
+}
+
+h1 em, h2 em, h3 em, .display-headline em, .section-headline em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--on-surface-accent, var(--aqua));
+  text-decoration: underline;
+  text-decoration-color: var(--on-surface-accent-underline, var(--tint-aqua-28));
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.12em;
+}
+
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-mono);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  font-variant-numeric: tabular-nums;
+}
+
+.mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Surfaces (Use inherited custom properties so nested surfaces always win cleanly) */
+.surface-paper,
+.surface-paper-mist {
+  --on-surface: var(--ink);
+  --on-surface-muted: var(--muted);
+  --on-surface-accent: var(--aqua-deep);
+  --on-surface-accent-underline: var(--tint-teal-28);
+  --on-surface-hairline: var(--hairline-paper);
+  --on-surface-numeral-bg: var(--numeral-gradient-paper);
+  --on-surface-focus: var(--ink);
+  --accordion-arrow-filter: none;
+  --accordion-active-color: var(--ink-2);
+  color: var(--on-surface);
+}
+.surface-paper {
+  background-color: var(--paper);
+}
+.surface-paper-mist {
+  background-color: var(--paper-2);
+}
+
+.surface-ink {
+  --on-surface: var(--paper);
+  --on-surface-muted: var(--muted-on-ink);
+  --on-surface-accent: var(--aqua);
+  --on-surface-accent-underline: var(--tint-aqua-35);
+  --on-surface-hairline: var(--hairline-ink);
+  --on-surface-numeral-bg: var(--numeral-gradient-ink);
+  --on-surface-focus: var(--aqua);
+  --accordion-arrow-filter: invert(0.9) sepia(0.2) hue-rotate(130deg);
+  --accordion-active-color: var(--aqua);
+  background-color: var(--ink);
+  color: var(--on-surface);
+}
+
+.text-muted-editorial {
+  color: var(--on-surface-muted, var(--muted));
+}
+
+/* Section Padding & Hairlines */
+.editorial-section {
+  padding-block: var(--section-py);
+  position: relative;
+}
+
+.hairline-top {
+  border-top: 1px solid var(--on-surface-hairline, var(--hairline-paper));
+}
+.hairline-top--ink {
+  border-top: 1px solid var(--hairline-ink);
+}
+
+.hairline-bottom {
+  border-bottom: 1px solid var(--on-surface-hairline, var(--hairline-paper));
+}
+
+/* Brand-Matched Editorial Section Numerals (01, 02, 03...) */
+.section-numeral {
+  font-family: var(--font-display);
+  font-size: clamp(3.75rem, 7vw, 5.75rem);
+  line-height: 0.9;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  background: var(--on-surface-numeral-bg, var(--numeral-gradient-paper));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 0;
+  user-select: none;
+  display: inline-block;
+}
+
+/* Margin Note */
+.margin-note {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: 1.55;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding-left: 0.85rem;
+  border-left: 2px solid var(--aqua);
+  color: var(--on-surface-muted, var(--muted));
+}
+
+/* Container overrides */
+.container-editorial {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 3.5vw, 3rem);
+}
+
+/* Links */
+a {
+  color: inherit;
+}
+
+.link-draw {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  text-decoration: none;
+  padding-bottom: 2px;
+}
+.link-draw::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform var(--t-med) var(--ease-out-expo);
+}
+.link-draw:hover::after,
+.link-draw:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+/* Images & Organic Masks */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.photo-arch {
+  border-radius: var(--radius-arch);
+  overflow: hidden;
+  background-color: var(--ink-2);
+}
+.photo-pill {
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  background-color: var(--ink-2);
+}
+.photo-editorial {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--ink-2);
+}
+.photo-editorial img,
+.photo-arch img,
+.photo-pill img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.88) contrast(1.03);
+  transition: transform 0.9s var(--ease-out-expo), filter 0.6s ease;
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .custom-cursor,
+  .page-wipe {
+    display: none !important;
+  }
+}

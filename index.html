@@ -1,0 +1,1967 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DNA Carelinks | Healthcare Operations Partner for RCM, RPM, CCM &amp; Telehealth</title>
+  <meta name="description"
+    content="DNA Carelinks connects Revenue Cycle Management (RCM), Remote Patient Monitoring (RPM), Chronic Care Management (CCM), Telehealth Support, and Patient Access for hospitals, clinics, and physician groups.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="DNA Carelinks | Healthcare Operations Partner">
+  <meta property="og:description"
+    content="Transforming healthcare operations through RCM, Telehealth, Remote Patient Monitoring, and Chronic Care Management.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dnacarelinks.example/">
+  <meta property="og:image" content="images/about-nurse-bp.jpg">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Google Fonts: Instrument Serif, DM Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..500&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS (Grid, Utilities, Collapse/Offcanvas, Accordion ONLY) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom Design System -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <!-- JSON-LD Structured Data: Organization, MedicalBusiness, FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Organization", "MedicalBusiness"],
+        "name": "DNA Carelinks",
+        "url": "https://dnacarelinks.example/",
+        "description": "Healthcare operations partner providing Revenue Cycle Management (RCM), Remote Patient Monitoring (RPM), Chronic Care Management (CCM), Telehealth Support, Virtual Assistance, and Medical Call Center Services.",
+        "email": "hello@dnacarelinks.example",
+        "telephone": "+1-555-014-8820",
+        "areaServed": "US",
+        "knowsAbout": ["Revenue Cycle Management", "Remote Patient Monitoring", "Chronic Care Management", "Telehealth Support", "Medical Call Center"]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long does onboarding take for RCM, RPM, or CCM?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Onboarding timelines depend on EHR access, payer mix, and scope. Structured single-strand engagements typically begin phased workflow discovery within 2 to 4 weeks after agreements and business associate terms are finalized."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which EHR and practice management platforms do you support?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our teams work inside Athenahealth, eClinicalWorks, Kareo, AdvancedMD, NextGen, Epic, and Cerner environments. Exact integration scope varies by client permissions and system configuration."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are HIPAA-aligned safeguards handled?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Operations run with role-based access controls, multi-factor authentication, encryption in transit and at rest, audit trails, and documented incident response. Applicable privacy obligations and Business Associate Agreements are confirmed prior to handling PHI."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who reviews RPM alerts and how is clinical escalation defined?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Threshold parameters, alert review roles, expected response windows, after-hours coverage, and clinical escalation pathways are formally defined with each client's medical leadership during onboarding."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is pricing structured across service lines?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pricing models reflect the chosen scope, specialty complexity, and encounter volume, structured transparently during scoping without hidden administrative add-ons."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are RPM devices distributed and supported for patients?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Approved cellular or connected blood-pressure cuffs, glucose meters, scales, and pulse oximeters are configured for patient use alongside plain-language setup guidance and ongoing technical troubleshooting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What operational reporting does leadership receive?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Clients receive scheduled reports covering claim status, denial root causes, AR aging, days in AR, RPM reading participation, unresolved flags, and CCM outreach completion."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we start with one service strand and expand later?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Many organisations begin with RCM denial recovery or patient-access desk coverage before adding RPM or CCM workflows under separate role-based permissions."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="surface-paper">
+  <div id="dna-preloader" class="dna-preloader" aria-hidden="true">
+    <div class="dna-preloader__stage">
+      <div class="dna-preloader__crest">
+        <div class="dna-preloader__medallion">
+          <img class="dna-preloader__logo" src="images/dna-logo-exact.png" width="1142" height="560" alt="">
+        </div>
+      </div>
+      <div class="dna-preloader__meta">
+        <div class="dna-preloader__track">
+          <div class="dna-preloader__fill" id="dna-preloader-fill"></div>
+        </div>
+        <div class="dna-preloader__row">
+          <span>Healthcare Operations</span>
+          <span class="dna-preloader__pct mono-num" id="dna-preloader-pct">00%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor" aria-hidden="true">
+    <div class="custom-cursor__dot"></div>
+    <div class="custom-cursor__ring"></div>
+  </div>
+
+  <!-- Minimal Vertical Scroll Progress Indicator -->
+  <div class="scroll-helix-rail" aria-hidden="true">
+    <svg viewBox="0 0 6 260" fill="none">
+      <line x1="3" y1="4" x2="3" y2="256" stroke="var(--tint-ink-12)" stroke-width="2" stroke-linecap="round" />
+      <line id="scroll-helix-fill-a" x1="3" y1="4" x2="3" y2="256" stroke="var(--aqua-mid)" stroke-width="2"
+        stroke-linecap="round" />
+    </svg>
+  </div>
+
+  <!-- Page Transition Wipe -->
+  <div class="page-wipe" aria-hidden="true">
+    <svg class="page-wipe__ring" viewBox="0 0 64 64" fill="none">
+      <circle cx="25" cy="32" r="12" stroke="var(--aqua)" stroke-width="3" />
+      <circle cx="39" cy="32" r="12" stroke="var(--aqua-mid)" stroke-width="3" />
+    </svg>
+  </div>
+
+  <!-- HEADER / NAVBAR -->
+  <header>
+    <nav class="navbar navbar-expand-lg dna-nav dna-nav--paper" aria-label="Primary navigation">
+      <div class="container-editorial d-flex align-items-center justify-content-between position-relative">
+        <a class="navbar-brand dna-logo" href="index.html" aria-label="DNA Carelinks home"><img class="dna-logo__img" src="images/dna-logo-exact.png" width="1142" height="560" alt="DNA Carelinks"></a>
+
+        <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#dnaMobileNav"
+          aria-controls="dnaMobileNav" aria-label="Open navigation menu">
+          Menu
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-center d-none d-lg-flex">
+          <ul class="navbar-nav align-items-center gap-1">
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item dna-mega-parent">
+              <a class="nav-link" href="services.html" aria-expanded="false">Services</a>
+              <div class="dna-mega-menu" role="region" aria-label="Services menu">
+                <div class="d-flex justify-content-between align-items-center mb-3 pb-2 hairline-bottom">
+                  <span class="mono-label" style="color: var(--aqua);">Six Operational Disciplines</span>
+                  <a href="integrated-solutions.html" class="mono-label link-draw" style="color: var(--sage);">View
+                    Integrated Solutions &rarr;</a>
+                </div>
+                <div class="row g-2">
+                  <div class="col-md-4">
+                    <a class="dna-mega-item" href="rcm.html">
+                      <span class="dna-mega-item__title">Revenue Cycle (RCM) <span
+                          style="color: var(--aqua);">&rarr;</span></span>
+                      <span class="dna-mega-item__desc">Eligibility, coding review, claim scrubbing, denial appeals, and
+                        AR recovery.</span>
+                    </a>
+                  </div>
+                  <div class="col-md-4">
+                    <a class="dna-mega-item" href="rpm.html">
+                      <span class="dna-mega-item__title">Remote Monitoring (RPM) <span
+                          style="color: var(--aqua);">&rarr;</span></span>
+                      <span class="dna-mega-item__desc">Connected vitals, threshold alert routing, adherence checks, and
+                        monthly summaries.</span>
+                    </a>
+                  </div>
+                  <div class="col-md-4">
+                    <a class="dna-mega-item" href="ccm.html">
+                      <span class="dna-mega-item__title">Chronic Care (CCM) <span
+                          style="color: var(--gold);">&rarr;</span></span>
+                      <span class="dna-mega-item__desc">Individualized care plans, monthly outreach, medication review,
+                        and barrier tracking.</span>
+                    </a>
+                  </div>
+                  <div class="col-md-4">
+                    <a class="dna-mega-item" href="telehealth.html">
+                      <span class="dna-mega-item__title">Telehealth Support <span>&rarr;</span></span>
+                      <span class="dna-mega-item__desc">Virtual visit scheduling, patient intake, tech checks, and
+                        provider coordination.</span>
+                    </a>
+                  </div>
+                  <div class="col-md-4">
+                    <a class="dna-mega-item" href="virtual-assistance.html">
+                      <span class="dna-mega-item__title">Virtual Assistance <span>&rarr;</span></span>
+                      <span class="dna-mega-item__desc">Remote medical receptionists, front-desk workflows, and referral
+                        management.</span>
+                    </a>
+                  </div>
+                  <div class="col-md-4">
+                    <a class="dna-mega-item" href="call-center.html">
+                      <span class="dna-mega-item__title">Medical Call Center <span>&rarr;</span></span>
+                      <span class="dna-mega-item__desc">24/7 inbound patient support, appointment reminders, and
+                        satisfaction outreach.</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="industries.html">Industries</a></li>
+            <li class="nav-item"><a class="nav-link" href="technology.html">Technology</a></li>
+            <li class="nav-item"><a class="nav-link" href="case-studies.html">Case Studies</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="d-none d-lg-block">
+          <a href="#contact-section" class="btn-dna btn-dna--coral btn-dna--sm magnetic-btn">
+            <span>Book Consultation</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Full-Screen Offcanvas Menu -->
+    <div class="offcanvas offcanvas-end dna-offcanvas" tabindex="-1" id="dnaMobileNav"
+      aria-labelledby="dnaMobileNavLabel">
+      <div class="offcanvas-header px-4 pt-4">
+        <span id="dnaMobileNavLabel" class="mono-label" style="color: var(--aqua);">DNA Carelinks</span>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close navigation menu"></button>
+      </div>
+      <div class="offcanvas-body px-4 d-flex flex-column justify-content-between pb-5">
+        <ul class="navbar-nav gap-1 mt-2">
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">All Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="rcm.html">Revenue Cycle (RCM)</a></li>
+          <li class="nav-item"><a class="nav-link" href="rpm.html">Remote Monitoring (RPM)</a></li>
+          <li class="nav-item"><a class="nav-link" href="ccm.html">Chronic Care (CCM)</a></li>
+          <li class="nav-item"><a class="nav-link" href="integrated-solutions.html">Integrated Solutions</a></li>
+          <li class="nav-item"><a class="nav-link" href="industries.html">Industries</a></li>
+          <li class="nav-item"><a class="nav-link" href="technology.html">Technology</a></li>
+          <li class="nav-item"><a class="nav-link" href="case-studies.html">Case Studies</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="pt-4">
+          <a href="#contact-section" class="btn-dna btn-dna--coral w-100" data-bs-dismiss="offcanvas">Book
+            Consultation</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- =====================================================================
+         01 HERO BANNER (FULL-BLEED CLINICAL CARE BANNER + CONTENT + CTAs)
+         ===================================================================== -->
+    <section class="hero-section surface-paper" aria-label="Hero Banner">
+      <!-- Full-Bleed Editorial Healthcare Banner Image + Smooth Logo-Blended Scrim -->
+      <div class="hero-banner-bg">
+        <img class="hero-banner-bg__img" src="images/hero-banner.jpg" width="1376" height="768"
+          alt="Physician in white coat and navy scrubs reviewing a digital tablet with a patient in a sunlit modern clinic">
+        <div class="hero-banner-bg__scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container-editorial hero-content my-auto">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <p class="mono-label mb-3" style="color: var(--aqua-deep);">Healthcare Operations Partner</p>
+            <h1 class="hero-h1">
+              Transforming Healthcare <em>Operations</em> Through RCM, Telehealth &amp; Remote Monitoring
+            </h1>
+            <p class="hero-sub">
+              Helping hospitals, clinics, and physician groups improve revenue integrity, patient engagement, and
+              operational efficiency.
+            </p>
+            <div class="d-flex flex-wrap align-items-center gap-4">
+              <a href="#contact-section" class="btn-dna btn-dna--coral magnetic-btn">
+                <span>Book Consultation</span>
+              </a>
+              <a href="contact.html?intent=demo" class="link-draw fw-semibold small" style="color: var(--ink);">
+                <span>Request Demo &rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom 7-Industry CSS Marquee -->
+      <div class="position-relative" style="z-index: 2;">
+        <div class="hero-marquee-bar" aria-label="Healthcare organizations served">
+          <div class="marquee-track">
+            <span class="marquee-item"><span class="marquee-dot"></span>Hospitals</span>
+            <span class="marquee-item"><span class="marquee-dot"></span>Multi-Specialty Clinics</span>
+            <span class="marquee-item"><span class="marquee-dot"></span>Primary Care Practices</span>
+            <span class="marquee-item"><span class="marquee-dot"></span>Diagnostic Centers</span>
+            <span class="marquee-item"><span class="marquee-dot"></span>Telemedicine Companies</span>
+            <span class="marquee-item"><span class="marquee-dot"></span>Home Healthcare Agencies</span>
+            <span class="marquee-item"><span class="marquee-dot"></span>Independent Physicians</span>
+            <span class="marquee-item"><span class="marquee-dot"></span>Hospitals</span>
+            <span class="marquee-item"><span class="marquee-dot"></span>Multi-Specialty Clinics</span>
+            <span class="marquee-item"><span class="marquee-dot"></span>Primary Care Practices</span>
+            <span class="marquee-item"><span class="marquee-dot"></span>Diagnostic Centers</span>
+            <span class="marquee-item"><span class="marquee-dot"></span>Telemedicine Companies</span>
+            <span class="marquee-item"><span class="marquee-dot"></span>Home Healthcare Agencies</span>
+            <span class="marquee-item"><span class="marquee-dot"></span>Independent Physicians</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         02 ABOUT (ICE-BLUE MIST)
+         ===================================================================== -->
+    <section id="about-section" class="editorial-section surface-paper surface-paper-mist">
+      <div class="container-editorial">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6 reveal-up">
+            <span class="section-numeral" aria-hidden="true">01</span>
+            <p class="mono-label mt-2 mb-3" style="color: var(--ink-2);">About DNA Carelinks</p>
+            <h2 class="section-headline mb-4">
+              A partner built on <em>precision</em> and care.
+            </h2>
+            <p class="mb-4" style="max-width: 58ch;">
+              DNA Carelinks connects the financial, administrative, and patient-engagement sides of care so clinicians
+              can focus on patients. Too often, practices manage billing queues in one silo, virtual check-ins in
+              another, and chronic care follow-ups in spreadsheets. We bring disciplined revenue cycle management,
+              remote monitoring workflows, chronic care coordination, and dedicated patient-access teams into one
+              accountable operation. Every handoff is documented, role-separated, and shaped around your clinical
+              protocols and EHR environment—delivering calm predictability for hospital leaders, practice managers, and
+              independent physicians alike.
+            </p>
+            <a href="about.html" class="btn-dna btn-dna--ghost-paper">
+              <span>Read our story</span>
+              <span class="btn-dna__arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+
+          <div class="col-lg-6 reveal-up">
+            <div class="about-photo-stack">
+              <div class="photo-arch about-photo-main">
+                <img src="images/about-nurse-bp.jpg" width="1000" height="667" loading="lazy"
+                  alt="Nurse demonstrating a home blood-pressure monitor cuff to an older adult patient in natural daylight">
+              </div>
+              <div class="photo-editorial about-photo-overlap">
+                <img src="images/hero-coordinator.jpg" width="1000" height="741" loading="lazy"
+                  alt="Clinical coordinator prepared for patient intake and workflow management">
+              </div>
+            </div>
+            <p class="margin-note mt-2">
+              Between-visit care coordination paired with disciplined back-office claim accuracy.
+            </p>
+          </div>
+        </div>
+
+        <!-- Helix Section Divider -->
+        <div class="helix-divider mt-5 pt-3" aria-hidden="true">
+          <span class="helix-divider__line"></span>
+          <svg class="helix-divider__svg" viewBox="0 0 86 18" fill="none">
+            <path d="M2 9 C14 2, 26 16, 43 9 C60 2, 72 16, 84 9" stroke="var(--aqua-deep)" stroke-width="1.5"
+              stroke-linecap="round" />
+            <path d="M2 9 C14 16, 26 2, 43 9 C60 16, 72 2, 84 9" stroke="var(--aqua)" stroke-width="1.2"
+              stroke-linecap="round" />
+          </svg>
+          <span class="helix-divider__line"></span>
+        </div>
+
+        <!-- Mission & Vision Hairline Row -->
+        <div class="row g-4 mt-3">
+          <div class="col-md-6 pe-md-4 reveal-up">
+            <span class="mono-label d-block mb-2" style="color: var(--muted);">Our Mission</span>
+            <p class="mission-statement mb-0">
+              Give medical teams quiet, reliable operational support that protects revenue integrity and keeps patients
+              connected between appointments.
+            </p>
+          </div>
+          <div class="col-md-6 ps-md-4 reveal-up">
+            <span class="mono-label d-block mb-2" style="color: var(--muted);">Our Vision</span>
+            <p class="mission-statement mb-0">
+              A healthcare delivery model where administrative clarity and longitudinal patient care reinforce one
+              another without clinician burnout.
+            </p>
+          </div>
+        </div>
+
+        <!-- Leadership Team (Horizontal Scroll Portrait Strip) -->
+        <!-- replace with client team -->
+        <div class="mt-5 pt-5 hairline-top">
+          <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+            <div>
+              <span class="mono-label" style="color: var(--muted);">Leadership Team
+                <!-- replace with client team --></span>
+              <h3 class="sub-headline mt-2 mb-0">Operators across clinical workflows and revenue integrity.</h3>
+            </div>
+            <span class="mono-label" style="color: var(--muted);">Hover or tap portrait for bio</span>
+          </div>
+
+          <div class="team-scroll-strip">
+            <!-- replace with client team -->
+            <article class="team-card" tabindex="0">
+              <img class="team-card__img" src="images/team-1.jpg" width="1000" height="1500" loading="lazy"
+                alt="Placeholder leadership portrait for Managing Director">
+              <div class="team-card__body">
+                <span class="mono-label" style="color: var(--aqua);">Managing Director</span>
+                <h4 class="mt-1 mb-0">Dr. Arjun Mehta <span class="mono-label"
+                    style="font-size:0.65rem;color:var(--muted-on-ink);">(Placeholder)</span></h4>
+                <p class="team-card__bio mb-0">18 years leading multi-specialty ambulatory operations, EHR governance,
+                  and compliant care-coordination programs.</p>
+              </div>
+            </article>
+
+            <article class="team-card" tabindex="0">
+              <img class="team-card__img" src="images/industry-hospital.jpg" width="896" height="1200" loading="lazy"
+                alt="Placeholder leadership portrait for VP of Revenue Cycle">
+              <div class="team-card__body">
+                <span class="mono-label" style="color: var(--aqua);">VP, Revenue Cycle</span>
+                <h4 class="mt-1 mb-0">Elena Vance, CPC <span class="mono-label"
+                    style="font-size:0.65rem;color:var(--muted-on-ink);">(Placeholder)</span></h4>
+                <p class="team-card__bio mb-0">Oversees coding quality review, payer denial analytics, prior
+                  authorization desks, and hospital AR recovery workflows.</p>
+              </div>
+            </article>
+
+            <article class="team-card" tabindex="0">
+              <img class="team-card__img" src="images/industry-homecare.jpg" width="896" height="1200" loading="lazy"
+                alt="Placeholder leadership portrait for Director of Care Coordination">
+              <div class="team-card__body">
+                <span class="mono-label" style="color: var(--gold);">Director, RPM &amp; CCM</span>
+                <h4 class="mt-1 mb-0">Priya Nair, RN <span class="mono-label"
+                    style="font-size:0.65rem;color:var(--muted-on-ink);">(Placeholder)</span></h4>
+                <p class="team-card__bio mb-0">Designs patient onboarding, device adherence protocols, threshold
+                  escalation routing, and monthly CCM outreach frameworks.</p>
+              </div>
+            </article>
+
+            <article class="team-card" tabindex="0">
+              <img class="team-card__img" src="images/industry-lab.jpg" width="896" height="1200" loading="lazy"
+                alt="Placeholder leadership portrait for Head of Security and Compliance">
+              <div class="team-card__body">
+                <span class="mono-label" style="color: var(--aqua);">Head of Security &amp; Compliance</span>
+                <h4 class="mt-1 mb-0">Marcus Thorne <span class="mono-label"
+                    style="font-size:0.65rem;color:var(--muted-on-ink);">(Placeholder)</span></h4>
+                <p class="team-card__bio mb-0">Leads role-based access engineering, audit logging, encryption controls,
+                  and Business Associate readiness.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 3-Pillar Assurance Cards -->
+        <div class="row g-4 mt-4 pt-3">
+          <div class="col-md-4">
+            <div class="pillar-card d-flex gap-3 align-items-start">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--aqua-deep)" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" class="flex-shrink-0 mt-1" aria-hidden="true">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+              </svg>
+              <div>
+                <h4 class="h6 mb-1">Healthcare Expertise</h4>
+                <p class="small text-muted-editorial mb-0">Specialists trained in ambulatory, hospital, diagnostic, and
+                  home-health operational workflows.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="pillar-card d-flex gap-3 align-items-start">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--aqua-deep)" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" class="flex-shrink-0 mt-1" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+              <div>
+                <h4 class="h6 mb-1">HIPAA-Aligned Processes</h4>
+                <p class="small text-muted-editorial mb-0">Documented safeguards, BAA readiness, and minimum-necessary
+                  PHI handling across every queue.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="pillar-card d-flex gap-3 align-items-start">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--aqua-deep)" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" class="flex-shrink-0 mt-1" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
+              <div>
+                <h4 class="h6 mb-1">Data Security &amp; Compliance</h4>
+                <p class="small text-muted-editorial mb-0">Role-based permissions separating clinical records from
+                  billing data with full audit logs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         03 SERVICES: "THREE STRANDS, ONE HELIX" (PURE CLEAN WHITE & BLUE)
+         ===================================================================== -->
+    <section id="services-section" class="editorial-section surface-paper">
+      <div class="container-editorial">
+        <div class="row align-items-end g-4 mb-5">
+          <div class="col-lg-8">
+            <span class="section-numeral" aria-hidden="true">02</span>
+            <p class="mono-label mt-2 mb-3" style="color: var(--aqua-deep);">Core &amp; Supporting Services</p>
+            <h2 class="section-headline mb-0">Three strands, one <em>helix</em>.</h2>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <p class="small text-muted-editorial mb-0">
+              Select a strand below to inspect workflows, capabilities, and reporting deliverables.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-5">
+          <!-- Sticky Left Rail with 3-Strand Splitting SVG -->
+          <div class="col-lg-3">
+            <div class="strands-rail">
+              <svg id="strands-rail-svg" width="120" height="220" viewBox="0 0 120 220" fill="none" aria-hidden="true">
+                <!-- Unified top stem splitting into 3 strands -->
+                <path id="rail-strand-rcm" d="M60 10 C60 45, 24 65, 24 115 C24 165, 24 190, 24 212" stroke="var(--aqua-deep)"
+                  stroke-width="3.5" stroke-linecap="round" stroke-opacity="1" />
+                <path id="rail-strand-rpm" d="M60 10 C60 45, 60 70, 60 115 C60 165, 60 190, 60 212" stroke="var(--aqua)"
+                  stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.28" />
+                <path id="rail-strand-ccm" d="M60 10 C60 45, 96 65, 96 115 C96 165, 96 190, 96 212" stroke="var(--gold)"
+                  stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.28" />
+                <circle cx="60" cy="10" r="5" fill="var(--ink)" />
+                <circle cx="24" cy="212" r="4" fill="var(--aqua-deep)" />
+                <circle cx="60" cy="212" r="4" fill="var(--aqua)" />
+                <circle cx="96" cy="212" r="4" fill="var(--gold)" />
+              </svg>
+
+              <ul class="strand-indicator-list" role="tablist" aria-label="Service strand selector">
+                <li>
+                  <button type="button" class="strand-indicator is-active" data-strand="rcm" data-service-tab="rcm"
+                    role="tab" aria-selected="true">
+                    <span class="strand-indicator__dot" style="background: var(--aqua-deep);"></span>
+                    <span>A &middot; Revenue Cycle (RCM)</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="strand-indicator" data-strand="rpm" data-service-tab="rpm" role="tab"
+                    aria-selected="false">
+                    <span class="strand-indicator__dot" style="background: var(--aqua);"></span>
+                    <span>B &middot; Remote Monitoring (RPM)</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="strand-indicator" data-strand="ccm" data-service-tab="ccm" role="tab"
+                    aria-selected="false">
+                    <span class="strand-indicator__dot" style="background: var(--gold);"></span>
+                    <span>C &middot; Chronic Care (CCM)</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="strand-indicator" data-strand="all" data-service-tab="access" role="tab"
+                    aria-selected="false">
+                    <span class="strand-indicator__dot" style="background: var(--ink);"></span>
+                    <span>D &middot; Access &amp; Call Center</span>
+                  </button>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right Side: Clean Tabbed Showcase -->
+          <div class="col-lg-9">
+            <div class="services-tab-bar" role="tablist" aria-label="Service category tabs">
+              <button type="button" class="services-tab-btn is-active" data-service-tab="rcm" role="tab"
+                aria-selected="true">
+                <span class="services-tab-btn__num">01</span> Revenue Cycle (RCM)
+              </button>
+              <button type="button" class="services-tab-btn" data-service-tab="rpm" role="tab" aria-selected="false">
+                <span class="services-tab-btn__num">02</span> Remote Monitoring (RPM)
+              </button>
+              <button type="button" class="services-tab-btn" data-service-tab="ccm" role="tab" aria-selected="false">
+                <span class="services-tab-btn__num">03</span> Chronic Care (CCM)
+              </button>
+              <button type="button" class="services-tab-btn" data-service-tab="access" role="tab" aria-selected="false">
+                <span class="services-tab-btn__num">04</span> Telehealth &amp; Call Center
+              </button>
+            </div>
+
+            <!-- PANEL A: RCM "THE CLAIM JOURNEY" (Minimalist Open Stepper) -->
+            <article id="stage-rcm" class="service-tab-panel" data-tab-panel="rcm" role="tabpanel">
+              <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-2">
+                <span class="mono-label" style="color: var(--aqua-deep);">Strand A &middot; Revenue Cycle Management
+                  (RCM)</span>
+                <a href="rcm.html" class="mono-label link-draw" style="color: var(--aqua-deep);">Full RCM page
+                  &rarr;</a>
+              </div>
+              <h3 class="sub-headline mb-2">The Claim Journey</h3>
+              <p class="text-muted-editorial mb-0" style="max-width: 62ch;">
+                Every claim moves through eight checkpoints from patient registration to remittance reconciliation.
+                Select any step to inspect the operational control.
+              </p>
+
+              <!-- Minimalist Open 8-Step Stepper -->
+              <div class="claim-stepper" role="group" aria-label="Eight steps of the RCM claim journey">
+                <button type="button" class="claim-step-btn is-active" aria-pressed="true">
+                  <span class="claim-step-btn__num">01</span>
+                  <span class="claim-step-btn__title">Registration &amp; Insurance</span>
+                </button>
+                <button type="button" class="claim-step-btn" aria-pressed="false">
+                  <span class="claim-step-btn__num">02</span>
+                  <span class="claim-step-btn__title">Authorization &amp; Referral</span>
+                </button>
+                <button type="button" class="claim-step-btn" aria-pressed="false">
+                  <span class="claim-step-btn__num">03</span>
+                  <span class="claim-step-btn__title">Documentation &amp; Coding</span>
+                </button>
+                <button type="button" class="claim-step-btn" aria-pressed="false">
+                  <span class="claim-step-btn__num">04</span>
+                  <span class="claim-step-btn__title">Charge Capture</span>
+                </button>
+                <button type="button" class="claim-step-btn" aria-pressed="false">
+                  <span class="claim-step-btn__num">05</span>
+                  <span class="claim-step-btn__title">Claim Edits &amp; Submission</span>
+                </button>
+                <button type="button" class="claim-step-btn" aria-pressed="false">
+                  <span class="claim-step-btn__num">06</span>
+                  <span class="claim-step-btn__title">Payer Response &amp; Posting</span>
+                </button>
+                <button type="button" class="claim-step-btn" aria-pressed="false">
+                  <span class="claim-step-btn__num">07</span>
+                  <span class="claim-step-btn__title">Denial &amp; AR Follow-up</span>
+                </button>
+                <button type="button" class="claim-step-btn" aria-pressed="false">
+                  <span class="claim-step-btn__num">08</span>
+                  <span class="claim-step-btn__title">Reconciliation &amp; Reports</span>
+                </button>
+              </div>
+
+              <!-- Single Clean Detail Sheet -->
+              <div class="claim-detail-panel mb-4" aria-live="polite">
+                <div class="d-flex flex-wrap justify-content-between gap-2 mb-2">
+                  <span id="claim-detail-step" class="mono-label" style="color: var(--aqua-deep);">01 /
+                    Registration</span>
+                  <span id="claim-detail-output" class="mono-label" style="color: var(--muted);">Clean front-end intake
+                    record</span>
+                </div>
+                <h4 id="claim-detail-title" class="mb-2">Registration &amp; Insurance Checks</h4>
+                <p id="claim-detail-body" class="small text-muted-editorial mb-0">
+                  Verify patient demographics, guarantor details, active coverage, copayments, deductibles, and
+                  coordination of benefits before the visit.
+                </p>
+              </div>
+
+              <!-- Tidy 3-Column Capability List -->
+              <div class="mb-4">
+                <span class="mono-label d-block mb-2" style="color: var(--muted);">RCM Capabilities Covered</span>
+                <ul class="rcm-capability-list">
+                  <li>Medical Coding</li>
+                  <li>Medical Billing</li>
+                  <li>Charge Entry</li>
+                  <li>Payment Posting</li>
+                  <li>Eligibility Verification</li>
+                  <li>Prior Authorization</li>
+                  <li>AR Follow-Up</li>
+                  <li>Denial Management</li>
+                  <li>Credentialing</li>
+                  <li>Accounts Receivable Recovery</li>
+                  <li>Patient Billing Support</li>
+                  <li>RCM Analytics</li>
+                </ul>
+              </div>
+
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 pt-3 hairline-top">
+                <p class="small text-muted-editorial mb-0">
+                  <strong style="color: var(--ink);">Reports we provide:</strong> claim status, denial trends, AR aging,
+                  days in AR, clean-claim performance, payment variance, and collection trends.
+                </p>
+                <a href="contact.html?service=RCM" class="btn-dna btn-dna--coral btn-dna--sm">Request an assessment</a>
+              </div>
+            </article>
+
+            <!-- PANEL B: RPM "A PATIENT'S DAY" (Clean Clinical Light Telemetry Sheet) -->
+            <article id="stage-rpm" class="service-tab-panel" data-tab-panel="rpm" role="tabpanel" hidden>
+              <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-2">
+                <span class="mono-label" style="color: var(--aqua-deep);">Strand B &middot; Remote Patient Monitoring
+                  (RPM)</span>
+                <a href="rpm.html" class="mono-label link-draw" style="color: var(--aqua-deep);">Full RPM page
+                  &rarr;</a>
+              </div>
+              <h3 class="sub-headline mb-2">A Patient&rsquo;s Day</h3>
+              <p class="text-muted-editorial mb-0" style="max-width: 62ch;">
+                Connected home readings flow into clean review queues—supporting compliance tracking, missing-reading
+                outreach, alert routing, and monthly reporting.
+              </p>
+
+              <div class="rpm-mock">
+                <div
+                  class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3 pb-2 hairline-bottom">
+                  <span class="mono-label" style="color: var(--gold-text-dark);">ILLUSTRATIVE SAMPLE DATA</span>
+                  <div class="d-flex flex-wrap gap-2" role="tablist" aria-label="RPM monitoring modes">
+                    <button type="button" class="rpm-tab-btn is-active" data-rpm-mode="all" role="tab"
+                      aria-selected="true">All Vitals</button>
+                    <button type="button" class="rpm-tab-btn" data-rpm-mode="bp" role="tab" aria-selected="false">Blood
+                      Pressure</button>
+                    <button type="button" class="rpm-tab-btn" data-rpm-mode="diabetes" role="tab"
+                      aria-selected="false">Diabetes</button>
+                    <button type="button" class="rpm-tab-btn" data-rpm-mode="weight" role="tab"
+                      aria-selected="false">Weight &amp; SpO2</button>
+                  </div>
+                </div>
+
+                <div class="row g-3 mb-3">
+                  <div class="col-6 col-xl-3">
+                    <div id="rpm-tile-bp" class="rpm-tile">
+                      <span class="mono-label" style="color: var(--muted);">Blood Pressure</span>
+                      <div class="d-flex align-items-baseline gap-2 mt-1 mb-2">
+                        <strong id="rpm-val-bp" class="mono-num fs-5">124/78</strong>
+                        <span id="rpm-unit-bp" class="small text-muted-editorial">mmHg</span>
+                      </div>
+                      <div style="height: 46px;"><canvas id="rpm-chart-bp"
+                          aria-label="Blood pressure trend sparkline"></canvas></div>
+                    </div>
+                  </div>
+                  <div class="col-6 col-xl-3">
+                    <div id="rpm-tile-glucose" class="rpm-tile">
+                      <span class="mono-label" style="color: var(--muted);">Diabetes / Glucose</span>
+                      <div class="d-flex align-items-baseline gap-2 mt-1 mb-2">
+                        <strong id="rpm-val-glucose" class="mono-num fs-5">138</strong>
+                        <span id="rpm-unit-glucose" class="small text-muted-editorial">mg/dL</span>
+                      </div>
+                      <div style="height: 46px;"><canvas id="rpm-chart-glucose"
+                          aria-label="Blood glucose trend sparkline"></canvas></div>
+                    </div>
+                  </div>
+                  <div class="col-6 col-xl-3">
+                    <div id="rpm-tile-weight" class="rpm-tile">
+                      <span class="mono-label" style="color: var(--muted);">Weight</span>
+                      <div class="d-flex align-items-baseline gap-2 mt-1 mb-2">
+                        <strong id="rpm-val-weight" class="mono-num fs-5">174.2</strong>
+                        <span id="rpm-unit-weight" class="small text-muted-editorial">lbs</span>
+                      </div>
+                      <div style="height: 46px;"><canvas id="rpm-chart-weight"
+                          aria-label="Weight trend sparkline"></canvas></div>
+                    </div>
+                  </div>
+                  <div class="col-6 col-xl-3">
+                    <div id="rpm-tile-spo2" class="rpm-tile">
+                      <span class="mono-label" style="color: var(--muted);">Pulse Oximeter</span>
+                      <div class="d-flex align-items-baseline gap-2 mt-1 mb-2">
+                        <strong id="rpm-val-spo2" class="mono-num fs-5">97</strong>
+                        <span id="rpm-unit-spo2" class="small text-muted-editorial">%</span>
+                      </div>
+                      <div style="height: 46px;"><canvas id="rpm-chart-spo2"
+                          aria-label="Pulse oximeter trend sparkline"></canvas></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="d-flex flex-column gap-2">
+                  <div id="rpm-live-alert" class="rpm-alert-row">
+                    <span><strong class="mono-num">Queue #RPM-104</strong> &middot; Systolic reading crossed client
+                      protocol threshold</span>
+                    <span id="rpm-live-status" class="mono-label" style="color: var(--gold-text-dark);">Reviewed &amp; documented in
+                      patient log</span>
+                  </div>
+                  <div class="rpm-alert-row">
+                    <span><strong class="mono-num">Queue #RPM-118</strong> &middot; 48h missing glucose
+                      transmission</span>
+                    <span class="mono-label" style="color: var(--aqua-deep);">Adherence outreach scheduled</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="rpm-journey-strip" aria-label="RPM 7-step operational journey">
+                <span class="rpm-journey-step">1. Enroll &amp; Educate</span>
+                <span class="rpm-journey-step">2. Device Setup</span>
+                <span class="rpm-journey-step">3. Readings Transmitted</span>
+                <span class="rpm-journey-step">4. Trend Review &amp; Alerts</span>
+                <span class="rpm-journey-step">5. Outreach / Escalation</span>
+                <span class="rpm-journey-step">6. Documentation</span>
+                <span class="rpm-journey-step">7. Monthly Summary</span>
+              </div>
+
+              <p class="margin-note mt-4 mb-0">
+                Supports clinical care; does not replace clinician judgment. Escalation thresholds and response times
+                are agreed with each client during onboarding.
+              </p>
+            </article>
+
+            <!-- PANEL C: CCM "THE CARE PLAN" (Interactive Single Care Plan Sheet) -->
+            <article id="stage-ccm" class="service-tab-panel" data-tab-panel="ccm" role="tabpanel" hidden>
+              <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-2">
+                <span class="mono-label" style="color: var(--gold-text-dark);">Strand C &middot; Chronic Care Management (CCM)</span>
+                <a href="ccm.html" class="mono-label link-draw" style="color: var(--aqua-deep);">Full CCM page
+                  &rarr;</a>
+              </div>
+              <h3 class="sub-headline mb-2">The Care Plan</h3>
+              <p class="text-muted-editorial mb-4" style="max-width: 62ch;">
+                Monthly patient outreach, individualized care plan management, medication adherence checks,
+                plain-language education, and referral coordination between clinic visits.
+              </p>
+
+              <div class="row g-4 align-items-stretch">
+                <div class="col-md-5">
+                  <div class="ccm-step-list" role="group" aria-label="CCM care plan steps">
+                    <button type="button" class="ccm-selector-btn is-active"><span class="mono-label"
+                        style="color:var(--aqua-deep);">01</span> Patient Profile</button>
+                    <button type="button" class="ccm-selector-btn"><span class="mono-label"
+                        style="color:var(--aqua-deep);">02</span> Individualized Care Plan</button>
+                    <button type="button" class="ccm-selector-btn"><span class="mono-label"
+                        style="color:var(--aqua-deep);">03</span> Monthly Outreach</button>
+                    <button type="button" class="ccm-selector-btn"><span class="mono-label"
+                        style="color:var(--aqua-deep);">04</span> Medication Adherence &amp; Education</button>
+                    <button type="button" class="ccm-selector-btn"><span class="mono-label"
+                        style="color:var(--aqua-deep);">05</span> Care Coordination</button>
+                    <button type="button" class="ccm-selector-btn"><span class="mono-label"
+                        style="color:var(--aqua-deep);">06</span> Plan Review</button>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="ccm-sheet d-flex flex-column justify-content-between" aria-live="polite">
+                    <div>
+                      <span id="ccm-sheet-step" class="mono-label" style="color: var(--gold-text-dark);">01 &middot; Patient
+                        Profile</span>
+                      <h4 id="ccm-sheet-title" class="mt-2 mb-2">Baseline Conditions, Allergies &amp; Barriers</h4>
+                      <div class="ccm-meta-grid small text-muted-editorial">
+                        <div class="ccm-meta-cell"><strong>Goals</strong><span id="ccm-sheet-goals">Consolidate active
+                            chronic conditions, medical history, and care-team contacts.</span></div>
+                        <div class="ccm-meta-cell"><strong>Barriers</strong><span id="ccm-sheet-barriers">Flag
+                            transportation, coverage, or language needs early.</span></div>
+                        <div class="ccm-meta-cell"><strong>Next Steps</strong><span id="ccm-sheet-next">Confirm program
+                            eligibility and documented patient consent.</span></div>
+                      </div>
+                    </div>
+                    <p class="small text-muted-editorial mt-4 mb-0 pt-3 hairline-top">
+                      Eligibility, consent, time documentation, and billing depend on applicable program and payer
+                      rules.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- PANEL D: PATIENT ACCESS & SUPPORT (Clean 3-Column Photo Grid) -->
+            <article id="stage-access" class="service-tab-panel" data-tab-panel="access" role="tabpanel" hidden>
+              <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-2">
+                <span class="mono-label" style="color: var(--aqua-deep);">Patient Access &amp; Support Operations</span>
+                <a href="services.html" class="mono-label link-draw" style="color: var(--aqua-deep);">All services
+                  &rarr;</a>
+              </div>
+              <h3 class="sub-headline mb-4">Front-desk, telehealth, and call-center continuity.</h3>
+
+              <div class="row g-4">
+                <div class="col-md-4">
+                  <article class="access-grid-card">
+                    <div class="access-grid-card__media">
+                      <img src="images/telehealth-video.jpg" width="1000" height="563" loading="lazy"
+                        alt="Physician conducting a calm telehealth video consultation with a patient on a laptop">
+                    </div>
+                    <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
+                      <div>
+                        <span class="mono-label" style="color: var(--aqua-deep);">04 &middot; Virtual Visits</span>
+                        <h4 class="h5 mt-2 mb-2">Telehealth Support</h4>
+                        <p class="small text-muted-editorial mb-3">Appointment scheduling, virtual visit coordination,
+                          intake, insurance verification, tech support, and follow-up calls.</p>
+                      </div>
+                      <a href="telehealth.html" class="mono-label link-draw" style="color: var(--aqua-deep);">Explore
+                        Telehealth &rarr;</a>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="col-md-4">
+                  <article class="access-grid-card">
+                    <div class="access-grid-card__media">
+                      <img src="images/reception.jpg" width="1376" height="768" loading="lazy"
+                        alt="Modern outpatient clinic reception desk with coordinator assisting a patient">
+                    </div>
+                    <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
+                      <div>
+                        <span class="mono-label" style="color: var(--aqua-deep);">05 &middot; Front Office</span>
+                        <h4 class="h5 mt-2 mb-2">Virtual Assistance</h4>
+                        <p class="small text-muted-editorial mb-3">Front desk support, remote medical receptionists,
+                          patient coordinators, and structured referral management.</p>
+                      </div>
+                      <a href="virtual-assistance.html" class="mono-label link-draw"
+                        style="color: var(--aqua-deep);">Explore Virtual Desk &rarr;</a>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="col-md-4">
+                  <article class="access-grid-card">
+                    <div class="access-grid-card__media">
+                      <img src="images/callcenter.jpg" width="1376" height="768" loading="lazy"
+                        alt="Patient support specialist wearing a headset in a sunlit medical call center">
+                    </div>
+                    <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
+                      <div>
+                        <span class="mono-label" style="color: var(--aqua-deep);">06 &middot; 24/7 Voice</span>
+                        <h4 class="h5 mt-2 mb-2">Medical Call Center</h4>
+                        <p class="small text-muted-editorial mb-3">Inbound patient support, outbound campaigns,
+                          appointment reminders, and patient satisfaction surveys.</p>
+                      </div>
+                      <a href="call-center.html" class="mono-label link-draw" style="color: var(--aqua-deep);">Explore
+                        Call Center &rarr;</a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         04 INTEGRATED SOLUTIONS (ICE-BLUE MIST)
+         ===================================================================== -->
+    <section class="editorial-section surface-paper surface-paper-mist">
+      <div class="container-editorial">
+        <div class="row g-5 align-items-center mb-5">
+          <div class="col-lg-7 reveal-up">
+            <span class="section-numeral" aria-hidden="true">03</span>
+            <p class="mono-label mt-2 mb-3" style="color: var(--ink-2);">Integrated Solutions</p>
+            <h2 class="section-headline mb-3">Separate disciplines. One <em>connected</em> system.</h2>
+            <p id="need-summary-text" class="text-muted-editorial mb-4" style="max-width: 60ch;">
+              When aligned together, CCM organizes care plans and outreach, RPM tracks readings and alerts, and RCM
+              manages eligibility, claims, and AR—with clinical and financial access separated by role-based
+              permissions.
+            </p>
+            <p class="mono-label mb-2" style="color: var(--ink);">What does your organisation need?</p>
+            <div class="d-flex flex-wrap gap-2">
+              <button type="button" class="need-chip is-active" data-need="all">All of it</button>
+              <button type="button" class="need-chip" data-need="denials">Cut denials</button>
+              <button type="button" class="need-chip" data-need="rpm">Monitor patients between visits</button>
+              <button type="button" class="need-chip" data-need="ccm">Support chronic patients</button>
+            </div>
+          </div>
+
+          <div class="col-lg-5 text-center reveal-up">
+            <!-- Strands merging back into one helix -->
+            <svg id="merge-helix-svg" width="240" height="190" viewBox="0 0 240 190" fill="none" aria-hidden="true">
+              <path d="M35 15 C35 75, 115 95, 120 140 C123 160, 110 175, 120 185" stroke="var(--aqua-deep)" stroke-width="2.5"
+                stroke-linecap="round" />
+              <path d="M120 15 C120 75, 120 115, 120 185" stroke="var(--aqua)" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M205 15 C205 75, 125 95, 120 140 C117 160, 130 175, 120 185" stroke="var(--gold)" stroke-width="2.5"
+                stroke-linecap="round" />
+              <circle cx="35" cy="15" r="5" fill="var(--aqua-deep)" />
+              <circle cx="120" cy="15" r="5" fill="var(--aqua)" />
+              <circle cx="205" cy="15" r="5" fill="var(--gold)" />
+              <circle cx="120" cy="150" r="9" stroke="var(--ink)" stroke-width="2" fill="var(--paper)" />
+              <text x="120" y="18" text-anchor="middle" fill="var(--ink)" font-family="JetBrains Mono"
+                font-size="9"></text>
+            </svg>
+            <p class="mono-label mt-2" style="color: var(--muted);">Strands converge under role-based governance</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="strand-card is-highlighted h-100" data-strand-card="denials">
+              <span class="mono-label" style="color: var(--aqua-deep);">RCM Strand</span>
+              <h3 class="h4 mt-2 mb-2">Financial Lifecycle</h3>
+              <p class="small text-muted-editorial mb-0">RCM organizes eligibility checks, authorizations where
+                applicable, coding review, claims, payments, denials, and AR follow-up.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="strand-card is-highlighted h-100" data-strand-card="rpm">
+              <span class="mono-label" style="color: var(--coral-hover);">RPM Strand</span>
+              <h3 class="h4 mt-2 mb-2">Connected Readings</h3>
+              <p class="small text-muted-editorial mb-0">RPM organizes device readings, trends, monitoring
+                participation, threshold alerts, and documented staff review.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="strand-card is-highlighted h-100" data-strand-card="ccm">
+              <span class="mono-label" style="color: var(--gold-text-dark);">CCM Strand</span>
+              <h3 class="h4 mt-2 mb-2">Care Continuity</h3>
+              <p class="small text-muted-editorial mb-0">CCM organizes individualized care plans, monthly outreach,
+                medication barriers, goals, and referral coordination.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="boundary-box mt-4 d-flex flex-wrap justify-content-between align-items-center gap-3">
+          <p class="small mb-0" style="max-width: 78ch;">
+            <strong>Governance note:</strong> Clinical records and billing data remain separated by role-based
+            permissions. A task logged in software is not automatically billable; reimbursement depends on current payer
+            rules and services actually delivered and documented.
+          </p>
+          <a href="integrated-solutions.html" class="mono-label link-draw">Scope details &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         05 FIND YOUR FIT QUIZ (INK)
+         ===================================================================== -->
+    <section id="fit-quiz-section" class="editorial-section surface-ink">
+      <div class="container-editorial">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5 reveal-up">
+            <span class="section-numeral" aria-hidden="true">04</span>
+            <p class="mono-label mt-2 mb-3" style="color: var(--aqua);">Interactive Assessment</p>
+            <h2 class="section-headline mb-3">Find your <em>operational</em> fit.</h2>
+            <p class="text-muted-editorial mb-0">
+              Answer four quick questions about your organisation, operational friction, monthly volume, and EHR
+              platform to map a recommended starting mix.
+            </p>
+          </div>
+
+          <div class="col-lg-7">
+            <div id="fit-quiz-container" class="quiz-box">
+              <div class="quiz-progress" aria-hidden="true">
+                <div id="quiz-progress-bar" class="quiz-progress__bar" style="width: 25%;"></div>
+              </div>
+
+              <div id="quiz-question-stage">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span id="quiz-step-label" class="mono-label" style="color: var(--aqua);">Step 01 of 04</span>
+                  <button id="quiz-back-btn" type="button" class="btn-dna btn-dna--ghost-ink btn-dna--sm"
+                    disabled>&larr; Back</button>
+                </div>
+                <h3 id="quiz-question" class="h4 mb-4">What type of healthcare organisation do you operate?</h3>
+                <div id="quiz-options" class="d-flex flex-column gap-2"></div>
+              </div>
+
+              <div id="quiz-result" hidden>
+                <span class="mono-label" style="color: var(--aqua);">Recommended Service Mix</span>
+                <h3 id="quiz-res-title" class="sub-headline mt-2 mb-3"></h3>
+                <div id="quiz-res-strands" class="mb-3"></div>
+                <p id="quiz-res-summary" class="text-muted-editorial mb-4"></p>
+                <div class="d-flex flex-wrap gap-3">
+                  <a id="quiz-res-cta" href="contact.html" class="btn-dna btn-dna--coral">Book a consultation</a>
+                  <button id="quiz-restart-btn" type="button" class="btn-dna btn-dna--ghost-ink">Start over</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         06 SAVINGS ESTIMATOR (ICE-BLUE MIST)
+         ===================================================================== -->
+    <section id="estimator-section" class="editorial-section surface-paper surface-paper-mist">
+      <div class="container-editorial">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6 reveal-up">
+            <span class="section-numeral" aria-hidden="true">05</span>
+            <p class="mono-label mt-2 mb-3" style="color: var(--ink-2);">Operational Planning Model</p>
+            <h2 class="section-headline mb-3">Savings &amp; recovery <em>estimator</em>.</h2>
+            <p class="text-muted-editorial mb-4">
+              Adjust your monthly claim volume, average claim value, and current denial rate to model conservative
+              recoverable potential from structured front-end checks and AR follow-up.
+            </p>
+
+            <div class="d-flex flex-column gap-4">
+              <div>
+                <div class="d-flex justify-content-between mb-1">
+                  <label for="est-claims" class="fw-semibold small">Monthly Claims Submitted</label>
+                  <span id="est-claims-val" class="mono-num fw-bold">2,500</span>
+                </div>
+                <input id="est-claims" class="dna-range" type="range" min="250" max="20000" step="250" value="2500">
+              </div>
+
+              <div>
+                <div class="d-flex justify-content-between mb-1">
+                  <label for="est-value" class="fw-semibold small">Average Claim Value (USD)</label>
+                  <span id="est-value-val" class="mono-num fw-bold">$165</span>
+                </div>
+                <input id="est-value" class="dna-range" type="range" min="60" max="600" step="5" value="165">
+              </div>
+
+              <div>
+                <div class="d-flex justify-content-between mb-1">
+                  <label for="est-denial" class="fw-semibold small">Current Denial Rate (%)</label>
+                  <span id="est-denial-val" class="mono-num fw-bold">9.0%</span>
+                </div>
+                <input id="est-denial" class="dna-range" type="range" min="2" max="25" step="0.5" value="9">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="estimator-chart-box">
+              <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-3">
+                <span class="mono-label" style="color: var(--muted);">Conservative Annual Recovery Model (35% of
+                  Denied)</span>
+                <strong id="est-recoverable-val" class="mono-num fs-3" style="color: var(--ink);">$155,925</strong>
+              </div>
+              <div style="height: 250px;">
+                <canvas id="estimator-chart"
+                  aria-label="Bar chart comparing estimated annual denied volume against illustrative recoverable potential"></canvas>
+              </div>
+              <p class="small text-muted-editorial mt-3 mb-0">
+                <strong>Disclaimer:</strong> Illustrative estimate only. Actual results vary by payer mix, specialty and
+                workflow.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         07 INDUSTRIES SERVED (INK)
+         ===================================================================== -->
+    <section id="industries-section" class="editorial-section surface-ink industries-stage">
+      <div class="container-editorial">
+        <div class="row mb-5">
+          <div class="col-lg-8">
+            <span class="section-numeral" aria-hidden="true">06</span>
+            <p class="mono-label mt-2 mb-3" style="color: var(--aqua);">Who We Serve</p>
+            <h2 class="section-headline">Built for risk-averse <em>healthcare</em> leaders.</h2>
+          </div>
+        </div>
+
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-7">
+            <button type="button" class="industry-row is-active" data-img="images/industry-hospital.jpg"
+              data-alt="Hospital medical director and administrator reviewing operational workflows"
+              data-cap="Hospitals &middot; High-volume AR follow-up, prior authorization, and discharge follow-through.">
+              <span class="industry-row__title">Hospitals</span>
+              <span class="industry-row__note">High-volume denial management, discharge transitions, and 24/7 access
+                desks.</span>
+            </button>
+
+            <button type="button" class="industry-row" data-img="images/reception.jpg"
+              data-alt="Multi-specialty outpatient clinic reception and intake workflow"
+              data-cap="Multi-Specialty Clinics &middot; Coordinated scheduling, specialty coding review, and referral tracking.">
+              <span class="industry-row__title">Multi-Specialty Clinics</span>
+              <span class="industry-row__note">Cross-department referral coordination, eligibility checks, and
+                multi-payer billing.</span>
+            </button>
+
+            <button type="button" class="industry-row" data-img="images/about-nurse-bp.jpg"
+              data-alt="Primary care nurse guiding patient on blood pressure monitoring"
+              data-cap="Primary Care Practices &middot; Longitudinal CCM care plans and between-visit vitals monitoring.">
+              <span class="industry-row__title">Primary Care Practices</span>
+              <span class="industry-row__note">CCM patient outreach, preventive reminders, and steady clean-claim
+                throughput.</span>
+            </button>
+
+            <button type="button" class="industry-row" data-img="images/industry-lab.jpg"
+              data-alt="Diagnostic laboratory technician inspecting specimen vials"
+              data-cap="Diagnostic Centers &middot; Fast prior authorizations and accurate diagnostic charge entry.">
+              <span class="industry-row__title">Diagnostic Centers</span>
+              <span class="industry-row__note">Prior authorization turnaround, medical necessity checks, and test-order
+                intake.</span>
+            </button>
+
+            <button type="button" class="industry-row" data-img="images/telehealth-video.jpg"
+              data-alt="Clinician conducting a remote telehealth video consultation"
+              data-cap="Telemedicine Companies &middot; Virtual intake, device tech support, and multi-state verification.">
+              <span class="industry-row__title">Telemedicine Companies</span>
+              <span class="industry-row__note">Pre-visit patient readiness, insurance verification, and provider queue
+                support.</span>
+            </button>
+
+            <button type="button" class="industry-row" data-img="images/industry-homecare.jpg"
+              data-alt="Home healthcare nurse checking pulse oximetry during a daytime visit"
+              data-cap="Home Healthcare Agencies &middot; Connected vitals adherence and coordinated caregiver outreach.">
+              <span class="industry-row__title">Home Healthcare Agencies</span>
+              <span class="industry-row__note">RPM device compliance tracking, missing-reading calls, and care-plan
+                updates.</span>
+            </button>
+
+            <button type="button" class="industry-row" data-img="images/industry-physician.jpg"
+              data-alt="Physicians reviewing patient charts on a tablet in clinic office"
+              data-cap="Independent Physicians &middot; Dedicated virtual front desk and end-to-end billing relief.">
+              <span class="industry-row__title">Independent Physicians</span>
+              <span class="industry-row__note">Dedicated virtual receptionists and transparent AR recovery without
+                expanding headcount.</span>
+            </button>
+          </div>
+
+          <div class="col-lg-5 d-none d-lg-block">
+            <div class="industry-preview-frame">
+              <img id="industry-preview-img" src="images/industry-hospital.jpg" width="896" height="1200" loading="lazy"
+                alt="Hospital medical director and administrator reviewing operational workflows">
+            </div>
+            <p id="industry-preview-caption" class="mono-label mt-3" style="color: var(--sage);">
+              Hospitals &middot; High-volume AR follow-up, prior authorization, and discharge follow-through.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         08 TECHNOLOGY (PAPER)
+         ===================================================================== -->
+    <section id="technology-section" class="editorial-section surface-paper overflow-hidden">
+      <div class="container-editorial mb-5">
+        <div class="row align-items-end g-4">
+          <div class="col-lg-8 reveal-up">
+            <span class="section-numeral" aria-hidden="true">07</span>
+            <p class="mono-label mt-2 mb-3" style="color: var(--ink-2);">EHR &amp; EMR Interoperability</p>
+            <h2 class="section-headline mb-0">Works inside the <em>systems</em> you already use.</h2>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <p class="margin-note text-start d-inline-block mb-0">
+              Integration scope varies by client permissions, API access, and vendor configuration.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Two Opposing CSS Marquees -->
+      <div class="marquee-bar py-2" aria-label="Supported EHR and EMR platforms row 1">
+        <div class="marquee-track">
+          <span class="ehr-wordmark">Athenahealth</span>
+          <span class="ehr-wordmark">eClinicalWorks</span>
+          <span class="ehr-wordmark">Kareo</span>
+          <span class="ehr-wordmark">AdvancedMD</span>
+          <span class="ehr-wordmark">NextGen</span>
+          <span class="ehr-wordmark">Epic</span>
+          <span class="ehr-wordmark">Cerner</span>
+          <span class="ehr-wordmark">Athenahealth</span>
+          <span class="ehr-wordmark">eClinicalWorks</span>
+          <span class="ehr-wordmark">Kareo</span>
+          <span class="ehr-wordmark">AdvancedMD</span>
+          <span class="ehr-wordmark">NextGen</span>
+          <span class="ehr-wordmark">Epic</span>
+          <span class="ehr-wordmark">Cerner</span>
+        </div>
+      </div>
+
+      <div class="marquee-bar py-2 mt-2" aria-label="Supported EHR and EMR platforms row 2">
+        <div class="marquee-track marquee-track--reverse">
+          <span class="ehr-wordmark">Cerner</span>
+          <span class="ehr-wordmark">Epic</span>
+          <span class="ehr-wordmark">NextGen</span>
+          <span class="ehr-wordmark">AdvancedMD</span>
+          <span class="ehr-wordmark">Kareo</span>
+          <span class="ehr-wordmark">eClinicalWorks</span>
+          <span class="ehr-wordmark">Athenahealth</span>
+          <span class="ehr-wordmark">Cerner</span>
+          <span class="ehr-wordmark">Epic</span>
+          <span class="ehr-wordmark">NextGen</span>
+          <span class="ehr-wordmark">AdvancedMD</span>
+          <span class="ehr-wordmark">Kareo</span>
+          <span class="ehr-wordmark">eClinicalWorks</span>
+          <span class="ehr-wordmark">Athenahealth</span>
+        </div>
+      </div>
+
+      <div class="container-editorial mt-4 text-center">
+        <a href="technology.html" class="btn-dna btn-dna--ghost-paper btn-dna--sm">Explore EHR integration details
+          &rarr;</a>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         09 WHY CHOOSE US (INK)
+         ===================================================================== -->
+    <section class="editorial-section surface-ink">
+      <div class="container-editorial">
+        <div class="row mb-4">
+          <div class="col-lg-8">
+            <span class="section-numeral" aria-hidden="true">08</span>
+            <p class="mono-label mt-2 mb-3" style="color: var(--aqua);">Operational Standards</p>
+            <h2 class="section-headline">Why healthcare groups <em>choose</em> DNA Carelinks.</h2>
+          </div>
+        </div>
+
+        <!-- REPLACE WITH VERIFIED FIGURES -->
+        <div>
+          <div class="why-row reveal-up">
+            <span class="mono-label" style="color: var(--aqua);">01</span>
+            <h3 class="h3 mb-0"><span class="link-draw">HIPAA-Aligned Operations</span></h3>
+            <p class="small text-muted-editorial mb-0">Role-based permissions, encrypted transport, audit logs, and
+              signed Business Associate Agreements before handling PHI.</p>
+          </div>
+          <div class="why-row reveal-up">
+            <span class="mono-label" style="color: var(--aqua);">02</span>
+            <h3 class="h3 mb-0"><span class="link-draw">Experienced RCM Specialists</span></h3>
+            <p class="small text-muted-editorial mb-0">Dedicated billing, coding-review, and AR analysts focused on
+              clean claims and root-cause denial resolution.</p>
+          </div>
+          <div class="why-row reveal-up">
+            <span class="mono-label" style="color: var(--aqua);">03</span>
+            <h3 class="h3 mb-0"><span class="link-draw">24/7 Support Coverage</span></h3>
+            <p class="small text-muted-editorial mb-0">Continuous patient-access coverage, after-hours routing rules,
+              and time-zone aligned coordinator shifts.</p>
+          </div>
+          <div class="why-row reveal-up">
+            <span class="mono-label" style="color: var(--aqua);">04</span>
+            <h3 class="h3 mb-0"><span class="link-draw">Reduced Avoidable Denials</span></h3>
+            <p class="small text-muted-editorial mb-0">Upfront eligibility checks, prior authorization tracking, and
+              pre-submission claim scrubbing catch errors early.</p>
+          </div>
+          <div class="why-row reveal-up">
+            <span class="mono-label" style="color: var(--aqua);">05</span>
+            <h3 class="h3 mb-0"><span class="link-draw">Faster, Steadier Collections</span></h3>
+            <p class="small text-muted-editorial mb-0">Consistent ERA posting and aged-AR prioritization prevent unpaid
+              claims from crossing payer filing deadlines.</p>
+          </div>
+          <div class="why-row reveal-up">
+            <span class="mono-label" style="color: var(--aqua);">06</span>
+            <h3 class="h3 mb-0"><span class="link-draw">Scalable Teams</span></h3>
+            <p class="small text-muted-editorial mb-0">Add seasonal capacity, new clinic locations, or RPM/CCM cohorts
+              without internal recruiting delays.</p>
+          </div>
+          <div class="why-row reveal-up">
+            <span class="mono-label" style="color: var(--aqua);">07</span>
+            <h3 class="h3 mb-0"><span class="link-draw">Disciplined Cost Savings</span></h3>
+            <p class="small text-muted-editorial mb-0">Lower fixed overhead per encounter while maintaining transparent
+              KPI reporting and direct team accountability.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         10 CASE STUDIES (ICE-BLUE MIST)
+         ===================================================================== -->
+    <section id="case-studies-section" class="editorial-section surface-paper surface-paper-mist">
+      <div class="container-editorial">
+        <div class="row align-items-end g-4 mb-5">
+          <div class="col-lg-8 reveal-up">
+            <span class="section-numeral" aria-hidden="true">09</span>
+            <p class="mono-label mt-2 mb-3" style="color: var(--ink-2);">Illustrative Outcomes</p>
+            <h2 class="section-headline mb-0">Measured operational <em>movement</em>.</h2>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="case-studies.html" class="btn-dna btn-dna--ghost-paper btn-dna--sm">View all case models &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Replace with verified, permissioned client data only. -->
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3">
+            <article class="case-card d-flex flex-column justify-content-between">
+              <div>
+                <span class="mono-label d-inline-block mb-2" style="color: var(--coral-hover);">ILLUSTRATIVE
+                  EXAMPLE</span>
+                <h3 class="h5 mb-2">Reduction in Claim Denials</h3>
+                <p class="small text-muted-editorial mb-3">Front-end eligibility and coding review workflow model
+                  comparing baseline vs. structured scrubbing.</p>
+              </div>
+              <div style="height: 170px;"><canvas id="case-chart-denials"
+                  aria-label="Illustrative claim denial comparison chart"></canvas></div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3">
+            <article class="case-card d-flex flex-column justify-content-between">
+              <div>
+                <span class="mono-label d-inline-block mb-2" style="color: var(--coral-hover);">ILLUSTRATIVE
+                  EXAMPLE</span>
+                <h3 class="h5 mb-2">Increase in Collections</h3>
+                <p class="small text-muted-editorial mb-3">Indexed net collection pace when daily ERA reconciliation and
+                  30/60/90-day AR queues are enforced.</p>
+              </div>
+              <div style="height: 170px;"><canvas id="case-chart-collections"
+                  aria-label="Illustrative collections index chart"></canvas></div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3">
+            <article class="case-card d-flex flex-column justify-content-between">
+              <div>
+                <span class="mono-label d-inline-block mb-2" style="color: var(--coral-hover);">ILLUSTRATIVE
+                  EXAMPLE</span>
+                <h3 class="h5 mb-2">Improved Patient Engagement</h3>
+                <p class="small text-muted-editorial mb-3">Scheduled monthly CCM outreach completion rate with bilingual
+                  coordinator follow-up.</p>
+              </div>
+              <div style="height: 170px;"><canvas id="case-chart-engagement"
+                  aria-label="Illustrative patient engagement chart"></canvas></div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3">
+            <article class="case-card d-flex flex-column justify-content-between">
+              <div>
+                <span class="mono-label d-inline-block mb-2" style="color: var(--coral-hover);">ILLUSTRATIVE
+                  EXAMPLE</span>
+                <h3 class="h5 mb-2">RPM Patient Outcomes</h3>
+                <p class="small text-muted-editorial mb-3">Active monthly device transmission adherence following
+                  structured setup and missing-reading calls.</p>
+              </div>
+              <div style="height: 170px;"><canvas id="case-chart-rpm"
+                  aria-label="Illustrative RPM adherence chart"></canvas></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         11 AI-ASSISTED, HUMAN-APPROVED (INK)
+         ===================================================================== -->
+    <section class="editorial-section surface-ink">
+      <div class="container-editorial">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5 reveal-up">
+            <span class="section-numeral" aria-hidden="true">10</span>
+            <p class="mono-label mt-2 mb-3" style="color: var(--aqua);">Responsible Workflow Automation</p>
+            <h2 class="section-headline mb-3">AI drafts. People <em>decide</em>.</h2>
+            <p class="text-muted-editorial mb-4">
+              Every automated summary is clearly labelled as a draft. Qualified staff verify coding, appeals, billing,
+              and clinical documentation before anything is saved or sent.
+            </p>
+            <p class="margin-note mb-0">
+              AI never diagnoses conditions, determines emergency safety, invents claim evidence, or replaces clinical
+              escalation protocols.
+            </p>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <div class="col-12 reveal-up">
+                <div class="ai-workflow-card">
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                    <span class="mono-label" style="color: var(--aqua);">RCM Assistance</span>
+                    <div class="d-flex flex-wrap gap-2">
+                      <span class="ai-badge-draft">AI Draft</span>
+                      <span class="ai-badge-human">Specialist Verified</span>
+                    </div>
+                  </div>
+                  <h3 class="h5 mb-2">Denial Categorization &amp; Queue Summaries</h3>
+                  <p class="small text-muted-editorial mb-0">Categorises denial reason codes, summarises payer
+                    correspondence, and flags missing claim attachments—while qualified billing staff verify coding,
+                    appeals, and submission decisions.</p>
+                </div>
+              </div>
+              <div class="col-12 reveal-up">
+                <div class="ai-workflow-card">
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                    <span class="mono-label" style="color: var(--aqua);">RPM Assistance</span>
+                    <div class="d-flex flex-wrap gap-2">
+                      <span class="ai-badge-draft">AI Draft</span>
+                      <span class="ai-badge-human">Clinician Protocol</span>
+                    </div>
+                  </div>
+                  <h3 class="h5 mb-2">Trend Summaries &amp; Missing-Data Flags</h3>
+                  <p class="small text-muted-editorial mb-0">Summarises reading trends and highlights missing
+                    transmission days for staff review; AI never diagnoses, assesses emergency safety, or replaces
+                    clinical escalation protocols.</p>
+                </div>
+              </div>
+              <div class="col-12 reveal-up">
+                <div class="ai-workflow-card">
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                    <span class="mono-label" style="color: var(--gold);">CCM Assistance</span>
+                    <div class="d-flex flex-wrap gap-2">
+                      <span class="ai-badge-draft">AI Draft</span>
+                      <span class="ai-badge-human">Staff Approved</span>
+                    </div>
+                  </div>
+                  <h3 class="h5 mb-2">Call Summaries &amp; Documentation Checks</h3>
+                  <p class="small text-muted-editorial mb-0">Drafts call summaries from documented facts, organises
+                    patient-stated barriers and goals, and flags incomplete care-plan fields for authorized staff
+                    sign-off.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         12 SECURITY & COMPLIANCE (PAPER)
+         ===================================================================== -->
+    <section class="editorial-section surface-paper">
+      <div class="container-editorial">
+        <div class="row g-5">
+          <div class="col-lg-4 reveal-up">
+            <span class="section-numeral" aria-hidden="true">11</span>
+            <p class="mono-label mt-2 mb-3" style="color: var(--ink-2);">Security &amp; Compliance</p>
+            <h2 class="section-headline mb-3">Controls built for <em>audits</em>.</h2>
+            <p class="small text-muted-editorial mb-0">
+              Applicable privacy obligations, contracts, vendor safeguards, and Business Associate arrangements are
+              confirmed before handling protected health information. HIPAA obligations depend on the parties and
+              service arrangement.
+            </p>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="row g-4">
+              <div class="col-sm-6 reveal-up">
+                <div class="security-card">
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="mono-label" style="color: var(--aqua-deep);">01 / Access</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--aqua-deep)" stroke-width="1.5"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                      <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                    </svg>
+                  </div>
+                  <h3 class="h5 mb-2">Role-Based Access Control</h3>
+                  <p class="small text-muted-editorial mb-0">Strict least-privilege permissions isolate clinical
+                    monitoring queues from financial billing ledgers.</p>
+                </div>
+              </div>
+              <div class="col-sm-6 reveal-up">
+                <div class="security-card">
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="mono-label" style="color: var(--aqua-deep);">02 / Identity</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--aqua-deep)" stroke-width="1.5"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="11" width="18" height="11" rx="2" />
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                    </svg>
+                  </div>
+                  <h3 class="h5 mb-2">Strong Authentication</h3>
+                  <p class="small text-muted-editorial mb-0">Enforced multi-factor authentication and session timeouts
+                    across all workstation and EHR access points.</p>
+                </div>
+              </div>
+              <div class="col-sm-6 reveal-up">
+                <div class="security-card">
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="mono-label" style="color: var(--aqua-deep);">03 / Data</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--aqua-deep)" stroke-width="1.5"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    </svg>
+                  </div>
+                  <h3 class="h5 mb-2">Encryption &amp; Secure Backups</h3>
+                  <p class="small text-muted-editorial mb-0">Encrypted transmission channels, encrypted storage, and
+                    verified backup recovery procedures.</p>
+                </div>
+              </div>
+              <div class="col-sm-6 reveal-up">
+                <div class="security-card">
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="mono-label" style="color: var(--aqua-deep);">04 / Oversight</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--aqua-deep)" stroke-width="1.5"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                    </svg>
+                  </div>
+                  <h3 class="h5 mb-2">Audit Trails &amp; Incident Response</h3>
+                  <p class="small text-muted-editorial mb-0">Immutable action logging paired with a documented incident
+                    response and notification protocol.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         13 ADDITIONAL SERVICES + FAQ (INK)
+         ===================================================================== -->
+    <section class="editorial-section surface-ink">
+      <div class="container-editorial">
+        <div class="mb-5 pb-5 hairline-bottom">
+          <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
+            <span class="mono-label" style="color: var(--aqua);">Additional Operational Modules</span>
+            <span class="mono-label" style="color: var(--muted-on-ink);">Modular Add-Ons &middot; Scoped Per
+              Client</span>
+          </div>
+          <div class="addon-grid">
+            <div class="addon-tile"><span class="mono-label d-block mb-1"
+                style="color:var(--aqua);font-size:0.65rem;">01</span>
+              <div class="small fw-semibold">Medical Transcription</div>
+            </div>
+            <div class="addon-tile"><span class="mono-label d-block mb-1"
+                style="color:var(--aqua);font-size:0.65rem;">02</span>
+              <div class="small fw-semibold">Medical Scribing</div>
+            </div>
+            <div class="addon-tile"><span class="mono-label d-block mb-1"
+                style="color:var(--aqua);font-size:0.65rem;">03</span>
+              <div class="small fw-semibold">Prior Authorization Services</div>
+            </div>
+            <div class="addon-tile"><span class="mono-label d-block mb-1"
+                style="color:var(--aqua);font-size:0.65rem;">04</span>
+              <div class="small fw-semibold">Insurance Verification</div>
+            </div>
+            <div class="addon-tile"><span class="mono-label d-block mb-1"
+                style="color:var(--aqua);font-size:0.65rem;">05</span>
+              <div class="small fw-semibold">Behavioral Health Support</div>
+            </div>
+            <div class="addon-tile"><span class="mono-label d-block mb-1"
+                style="color:var(--aqua);font-size:0.65rem;">06</span>
+              <div class="small fw-semibold">Transitional Care (TCM)</div>
+            </div>
+            <div class="addon-tile"><span class="mono-label d-block mb-1"
+                style="color:var(--aqua);font-size:0.65rem;">07</span>
+              <div class="small fw-semibold">Principal Care (PCM)</div>
+            </div>
+            <div class="addon-tile"><span class="mono-label d-block mb-1"
+                style="color:var(--aqua);font-size:0.65rem;">08</span>
+              <div class="small fw-semibold">Healthcare Staffing</div>
+            </div>
+            <div class="addon-tile"><span class="mono-label d-block mb-1"
+                style="color:var(--aqua);font-size:0.65rem;">09</span>
+              <div class="small fw-semibold">AI-Powered Follow-Up</div>
+            </div>
+            <div class="addon-tile"><span class="mono-label d-block mb-1"
+                style="color:var(--aqua);font-size:0.65rem;">10</span>
+              <div class="small fw-semibold">Patient Engagement Platform</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <span class="section-numeral" aria-hidden="true">12</span>
+            <p class="mono-label mt-2 mb-3" style="color: var(--aqua);">Frequently Asked Questions</p>
+            <h2 class="section-headline mb-3">Direct <em>answers</em> before we scope.</h2>
+            <p class="small text-muted-editorial mb-0">
+              Clear operational boundaries, EHR expectations, and compliance practices.
+            </p>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="accordion dna-accordion" id="homeFaqAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1"
+                    aria-expanded="true" aria-controls="faq1">
+                    How long does onboarding take for RCM, RPM, or CCM?
+                  </button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#homeFaqAccordion">
+                  <div class="accordion-body">
+                    Timelines depend on EHR access, payer mix, and service scope. Single-strand engagements typically
+                    begin structured workflow discovery within 2 to 4 weeks once agreements and BAA terms are finalized.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                    Which EHR and practice management platforms do you integrate with?
+                  </button>
+                </h3>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#homeFaqAccordion">
+                  <div class="accordion-body">
+                    Our teams work inside Athenahealth, eClinicalWorks, Kareo, AdvancedMD, NextGen, Epic, and Cerner
+                    environments. Exact integration depth varies by client licensing and permissions.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                    How do you handle HIPAA-aligned privacy and Business Associate Agreements?
+                  </button>
+                </h3>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#homeFaqAccordion">
+                  <div class="accordion-body">
+                    We operate with role-based access, MFA, encryption, audit trails, and documented incident response.
+                    Applicable privacy laws and BAA responsibilities are confirmed with your compliance team prior to
+                    handling PHI.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                    How is pricing structured?
+                  </button>
+                </h3>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#homeFaqAccordion">
+                  <div class="accordion-body">
+                    Pricing reflects your selected operational strands, monthly encounter or patient volume, and
+                    staffing coverage hours—presented transparently during proposal scoping.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                    How are RPM devices shipped, configured, and supported?
+                  </button>
+                </h3>
+                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#homeFaqAccordion">
+                  <div class="accordion-body">
+                    We coordinate onboarding and setup guidance for approved blood-pressure cuffs, glucose meters,
+                    scales, and pulse oximeters, and follow up on missing transmissions or device connectivity issues.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+                    What are expected response times and after-hours escalation rules?
+                  </button>
+                </h3>
+                <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#homeFaqAccordion">
+                  <div class="accordion-body">
+                    Who reviews RPM alerts, expected response windows, escalation pathways, and after-hours handling are
+                    formally defined with your clinical leadership during onboarding.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq7" aria-expanded="false" aria-controls="faq7">
+                    What reporting does leadership receive each month?
+                  </button>
+                </h3>
+                <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#homeFaqAccordion">
+                  <div class="accordion-body">
+                    Leadership packs cover claim status, denial root-cause trends, AR aging, days in AR, clean-claim
+                    rate, payment variance, RPM participation, and CCM outreach completion.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq8" aria-expanded="false" aria-controls="faq8">
+                    Can we begin with a single pilot workflow?
+                  </button>
+                </h3>
+                <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#homeFaqAccordion">
+                  <div class="accordion-body">
+                    Yes. Many practices start with a focused engagement—such as AR denial recovery, prior authorization,
+                    or RPM patient onboarding—before expanding to additional strands.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         14 CONTACT (ICE-BLUE MIST)
+         ===================================================================== -->
+    <section id="contact-section" class="editorial-section surface-paper surface-paper-mist">
+      <div class="container-editorial">
+        <div class="row g-4 g-lg-5 align-items-stretch">
+          <div class="col-lg-5 d-flex flex-column">
+            <div class="mb-4">
+              <span class="section-numeral" aria-hidden="true">13</span>
+              <p class="mono-label mt-2 mb-3" style="color: var(--aqua-deep);">Start a Conversation</p>
+              <h2 class="section-headline mb-3">Let&rsquo;s <em>link</em> your operations.</h2>
+              <p class="text-muted-editorial mb-0">
+                Schedule an operations assessment or tailored walkthrough of our RCM, RPM, CCM, and patient-access workflows.
+              </p>
+            </div>
+
+            <div class="bg-white border rounded-4 overflow-hidden shadow-sm d-flex flex-column flex-grow-1">
+              <div class="photo-editorial border-bottom" style="aspect-ratio: 16 / 9; border-radius: 0; flex-shrink: 0;">
+                <img src="images/contact-consultation.jpg" width="1376" height="768" loading="lazy"
+                  alt="Physician and healthcare operations director reviewing care analytics on a tablet in a sunlit clinic office">
+              </div>
+              <!-- PLACEHOLDER CONTACT DETAILS -->
+              <div class="p-4 d-flex flex-column justify-content-center gap-2 small text-muted-editorial flex-grow-1">
+                <div class="d-flex align-items-center gap-2">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--aqua-deep)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span><strong style="color: var(--ink);">Email:</strong> hello@dnacarelinks.example <!-- PLACEHOLDER --></span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--aqua-deep)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span><strong style="color: var(--ink);">Phone:</strong> +1 (555) 014-8820 <!-- PLACEHOLDER --></span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--aqua-deep)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span><strong style="color: var(--ink);">Office:</strong> 400 Healthcare Commons, Suite 300 <!-- PLACEHOLDER --></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 d-flex">
+            <form id="dna-contact-form" class="w-100 p-4 p-md-5 rounded-4 bg-white border shadow-sm d-flex flex-column justify-content-between" novalidate>
+              <!-- Honeypot anti-spam field -->
+              <div class="visually-hidden" aria-hidden="true">
+                <label for="website_url">Leave this field empty</label>
+                <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off">
+              </div>
+
+              <input type="hidden" id="selected-slot-input" name="preferred_slot" value="">
+              <input type="hidden" id="contact-intent" name="intent" value="Book Consultation">
+
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="contact-name" class="form-label small fw-semibold">Full Name *</label>
+                  <input id="contact-name" name="name" type="text" class="dna-input" required
+                    placeholder="Dr. Maya Lin">
+                </div>
+                <div class="col-md-6">
+                  <label for="contact-email" class="form-label small fw-semibold">Work Email *</label>
+                  <input id="contact-email" name="email" type="email" class="dna-input" required
+                    placeholder="maya.lin@clinic.org">
+                </div>
+                <div class="col-md-6">
+                  <label for="contact-org" class="form-label small fw-semibold">Organisation Name *</label>
+                  <input id="contact-org" name="organisation" type="text" class="dna-input" required
+                    placeholder="Oakridge Medical Group">
+                </div>
+                <div class="col-md-6">
+                  <label for="contact-role" class="form-label small fw-semibold">Your Role</label>
+                  <select id="contact-role" name="role" class="dna-select">
+                    <option>Hospital Administrator</option>
+                    <option>Practice Manager</option>
+                    <option>Physician / Medical Director</option>
+                    <option>Revenue Cycle Director</option>
+                    <option>Telemedicine / Home Health Lead</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="contact-service" class="form-label small fw-semibold">Primary Service Interest</label>
+                  <select id="contact-service" name="service" class="dna-select">
+                    <option>Integrated Solutions (RCM + RPM + CCM)</option>
+                    <option>Revenue Cycle Management (RCM)</option>
+                    <option>Remote Patient Monitoring (RPM)</option>
+                    <option>Chronic Care Management (CCM)</option>
+                    <option>Telehealth Support</option>
+                    <option>Healthcare Virtual Assistance</option>
+                    <option>Medical Call Center Services</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="contact-message" class="form-label small fw-semibold">Operational Notes</label>
+                  <textarea id="contact-message" name="message" rows="4" class="dna-textarea"
+                    placeholder="Share your EHR, current bottlenecks, or target launch window."></textarea>
+                </div>
+                <div class="col-12 d-flex flex-wrap gap-3 pt-2">
+                  <button type="submit" data-intent="Book Consultation" class="btn-dna btn-dna--coral magnetic-btn">Book
+                    Consultation</button>
+                  <button type="submit" data-intent="Request Demo" class="btn-dna btn-dna--ghost-paper">Request Demo
+                    &rarr;</button>
+                </div>
+              </div>
+
+              <div id="contact-form-status" hidden role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="dna-footer">
+    <div class="container-editorial">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="dna-logo mb-3" href="index.html" aria-label="DNA Carelinks home"><img class="dna-logo__img dna-logo__img--footer" src="images/dna-logo-exact.png" width="1142" height="560" loading="lazy" alt="DNA Carelinks"></a>
+          <p class="text-muted-editorial mt-3 mb-4" style="max-width: 34ch; font-size: 0.94rem;">
+            Healthcare operations partner aligning revenue cycle management, remote patient monitoring, chronic care
+            coordination, and patient access.
+          </p>
+          <div class="dna-footer__contact">
+            <a class="dna-footer__contact-link" href="mailto:hello@dnacarelinks.example">hello@dnacarelinks.example</a>
+            <span class="dna-footer__contact-meta">+1 (555) 014-8820 &middot; 24/7 Operations</span>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h2 class="dna-footer__heading">Core Strands</h2>
+          <ul class="dna-footer__list">
+            <li><a href="rcm.html">Revenue Cycle (RCM)</a></li>
+            <li><a href="rpm.html">Remote Monitoring (RPM)</a></li>
+            <li><a href="ccm.html">Chronic Care (CCM)</a></li>
+            <li><a href="integrated-solutions.html">Integrated Solutions</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h2 class="dna-footer__heading">Access &amp; Support</h2>
+          <ul class="dna-footer__list">
+            <li><a href="telehealth.html">Telehealth Support</a></li>
+            <li><a href="virtual-assistance.html">Healthcare Virtual Assistance</a></li>
+            <li><a href="call-center.html">Medical Call Center</a></li>
+            <li><a href="services.html">All Operational Services</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h2 class="dna-footer__heading">Company &amp; Compliance</h2>
+          <ul class="dna-footer__list">
+            <li><a href="about.html">About DNA Carelinks</a></li>
+            <li><a href="industries.html">Industries Served</a></li>
+            <li><a href="technology.html">EHR &amp; Technology</a></li>
+            <li><a href="case-studies.html">Illustrative Case Studies</a></li>
+            <li><a href="privacy.html">Privacy &amp; Security Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Service Boundaries</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="dna-footer__bottom">
+        <span>&copy; <span id="footer-year">2026</span> DNA Carelinks. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Integration (Placeholder Number) -->
+  <a class="whatsapp-fab"
+    href="https://wa.me/15550148820?text=Hello%20DNA%20Carelinks%2C%20I%20would%20like%20to%20schedule%20an%20operations%20consultation."
+    target="_blank" rel="noopener noreferrer" aria-label="Chat with DNA Carelinks on WhatsApp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--aqua)" stroke-width="1.6"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path
+        d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+    </svg>
+    <span class="whatsapp-fab__text">WhatsApp</span>
+  </a>
+
+  <!-- Allowed Lightweight CDN Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.17/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" defer></script>
+
+  <!-- DNA Carelinks Vanilla JS Modules -->
+  <script src="js/main.js" defer></script>
+  <script src="js/helix.js" defer></script>
+  <script src="js/services.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+  <script src="js/estimator.js" defer></script>
+  <script src="js/forms.js" defer></script>
+</body>
+
+</html>

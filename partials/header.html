@@ -1,0 +1,130 @@
+<!-- =========================================================================
+     DNA CARELINKS — SHARED HEADER PARTIAL (Reference & HTTP Include)
+     Note: Also embedded directly in each HTML page so file:// works without CORS.
+     ========================================================================= -->
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- Custom Cursor (Desktop only; hidden on touch & reduced-motion) -->
+<div class="custom-cursor" aria-hidden="true">
+  <div class="custom-cursor__dot"></div>
+  <div class="custom-cursor__ring"></div>
+</div>
+
+<!-- Vertical Scroll Progress Helix (Left Edge) -->
+<div class="scroll-helix-rail" aria-hidden="true">
+  <svg viewBox="0 0 14 260" fill="none">
+    <path d="M3 4 C11 26, 3 48, 11 70 C3 92, 11 114, 3 136 C11 158, 3 180, 11 202 C3 224, 11 246, 3 256" stroke="var(--tint-aqua-22)" stroke-width="1.2"/>
+    <path d="M11 4 C3 26, 11 48, 3 70 C11 92, 3 114, 11 136 C3 158, 11 180, 3 202 C11 224, 3 246, 11 256" stroke="var(--tint-teal-22)" stroke-width="1.2"/>
+    <path id="scroll-helix-fill-a" d="M3 4 C11 26, 3 48, 11 70 C3 92, 11 114, 3 136 C11 158, 3 180, 11 202 C3 224, 11 246, 3 256" stroke="var(--aqua)" stroke-width="1.6" stroke-linecap="round"/>
+    <path id="scroll-helix-fill-b" d="M11 4 C3 26, 11 48, 3 70 C11 92, 3 114, 11 136 C3 158, 11 180, 3 202 C11 224, 3 246, 11 256" stroke="var(--aqua-mid)" stroke-width="1.6" stroke-linecap="round"/>
+  </svg>
+</div>
+
+<!-- Page Transition Wipe -->
+<div class="page-wipe" aria-hidden="true">
+  <svg class="page-wipe__ring" viewBox="0 0 64 64" fill="none">
+    <circle cx="25" cy="32" r="12" stroke="var(--aqua)" stroke-width="3"/>
+    <circle cx="39" cy="32" r="12" stroke="var(--aqua-mid)" stroke-width="3"/>
+  </svg>
+</div>
+
+<header>
+  <nav class="navbar navbar-expand-lg dna-nav" aria-label="Primary navigation">
+    <div class="container-editorial d-flex align-items-center justify-content-between position-relative">
+      <a class="navbar-brand dna-logo" href="index.html" aria-label="DNA Carelinks home"><img class="dna-logo__img" src="images/dna-logo-exact.png" width="1142" height="560" alt="DNA Carelinks"></a>
+
+      <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#dnaMobileNav" aria-controls="dnaMobileNav" aria-label="Open navigation menu">
+        Menu
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-center d-none d-lg-flex">
+        <ul class="navbar-nav align-items-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item dna-mega-parent">
+            <a class="nav-link" href="services.html" aria-expanded="false">Services</a>
+            <div class="dna-mega-menu" role="region" aria-label="Services menu">
+              <div class="d-flex justify-content-between align-items-center mb-3 pb-2 hairline-bottom">
+                <span class="mono-label" style="color: var(--aqua);">Six Operational Disciplines</span>
+                <a href="integrated-solutions.html" class="mono-label link-draw" style="color: var(--sage);">View Integrated Solutions &rarr;</a>
+              </div>
+              <div class="row g-2">
+                <div class="col-md-4">
+                  <a class="dna-mega-item" href="rcm.html">
+                    <span class="dna-mega-item__title">Revenue Cycle (RCM) <span style="color: var(--aqua);">&rarr;</span></span>
+                    <span class="dna-mega-item__desc">Eligibility, coding review, claim scrubbing, denial appeals, and AR recovery.</span>
+                  </a>
+                </div>
+                <div class="col-md-4">
+                  <a class="dna-mega-item" href="rpm.html">
+                    <span class="dna-mega-item__title">Remote Monitoring (RPM) <span style="color: var(--coral);">&rarr;</span></span>
+                    <span class="dna-mega-item__desc">Connected vitals, threshold alert routing, adherence checks, and monthly summaries.</span>
+                  </a>
+                </div>
+                <div class="col-md-4">
+                  <a class="dna-mega-item" href="ccm.html">
+                    <span class="dna-mega-item__title">Chronic Care (CCM) <span style="color: var(--gold);">&rarr;</span></span>
+                    <span class="dna-mega-item__desc">Individualized care plans, monthly outreach, medication review, and barrier tracking.</span>
+                  </a>
+                </div>
+                <div class="col-md-4">
+                  <a class="dna-mega-item" href="telehealth.html">
+                    <span class="dna-mega-item__title">Telehealth Support <span>&rarr;</span></span>
+                    <span class="dna-mega-item__desc">Virtual visit scheduling, patient intake, tech checks, and provider coordination.</span>
+                  </a>
+                </div>
+                <div class="col-md-4">
+                  <a class="dna-mega-item" href="virtual-assistance.html">
+                    <span class="dna-mega-item__title">Virtual Assistance <span>&rarr;</span></span>
+                    <span class="dna-mega-item__desc">Remote medical receptionists, front-desk workflows, and referral management.</span>
+                  </a>
+                </div>
+                <div class="col-md-4">
+                  <a class="dna-mega-item" href="call-center.html">
+                    <span class="dna-mega-item__title">Medical Call Center <span>&rarr;</span></span>
+                    <span class="dna-mega-item__desc">24/7 inbound patient support, appointment reminders, and satisfaction outreach.</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="industries.html">Industries</a></li>
+          <li class="nav-item"><a class="nav-link" href="technology.html">Technology</a></li>
+          <li class="nav-item"><a class="nav-link" href="case-studies.html">Case Studies</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="d-none d-lg-block">
+        <a href="contact.html" class="btn-dna btn-dna--coral btn-dna--sm magnetic-btn">
+          <span>Book Consultation</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Full-Screen Offcanvas Menu -->
+  <div class="offcanvas offcanvas-end dna-offcanvas" tabindex="-1" id="dnaMobileNav" aria-labelledby="dnaMobileNavLabel">
+    <div class="offcanvas-header px-4 pt-4">
+      <span id="dnaMobileNavLabel" class="mono-label" style="color: var(--aqua);">DNA Carelinks</span>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close navigation menu"></button>
+    </div>
+    <div class="offcanvas-body px-4 d-flex flex-column justify-content-between pb-5">
+      <ul class="navbar-nav gap-1 mt-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">All Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="rcm.html">Revenue Cycle (RCM)</a></li>
+        <li class="nav-item"><a class="nav-link" href="rpm.html">Remote Monitoring (RPM)</a></li>
+        <li class="nav-item"><a class="nav-link" href="ccm.html">Chronic Care (CCM)</a></li>
+        <li class="nav-item"><a class="nav-link" href="integrated-solutions.html">Integrated Solutions</a></li>
+        <li class="nav-item"><a class="nav-link" href="industries.html">Industries</a></li>
+        <li class="nav-item"><a class="nav-link" href="technology.html">Technology</a></li>
+        <li class="nav-item"><a class="nav-link" href="case-studies.html">Case Studies</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="pt-4">
+        <a href="contact.html" class="btn-dna btn-dna--coral w-100">Book Consultation</a>
+      </div>
+    </div>
+  </div>
+</header>

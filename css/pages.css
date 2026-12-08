@@ -1,0 +1,1080 @@
+/* ==========================================================================
+   DNA CARELINKS — PAGE & SECTION SPECIFIC LAYOUTS
+   ========================================================================== */
+
+/* 01 HERO (Full-Bleed Clinical Operations Banner — White & Biomedical Blue) */
+.hero-section {
+  min-height: 100svh;
+  padding-top: var(--nav-height);
+  padding-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--paper);
+  color: var(--ink);
+}
+.hero-banner-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+.hero-banner-bg__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+  filter: saturate(0.96) contrast(1.03);
+}
+.hero-banner-bg__scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--hero-scrim-desktop);
+}
+@media (max-width: 991.98px) {
+  .hero-banner-bg__img {
+    object-position: center top;
+    opacity: 0.22;
+  }
+  .hero-banner-bg__scrim {
+    background: var(--hero-scrim-mobile);
+  }
+}
+.hero-content {
+  padding-block: clamp(2.5rem, 7vh, 5rem);
+  position: relative;
+  z-index: 2;
+}
+.hero-h1 {
+  font-size: clamp(2.25rem, 3.65vw, 3.7rem);
+  line-height: 1.06;
+  letter-spacing: -0.015em;
+  margin-bottom: 1.15rem;
+  color: var(--ink);
+}
+.hero-sub {
+  font-size: clamp(1rem, 1.15vw, 1.125rem);
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 46ch;
+  margin-bottom: 1.75rem;
+}
+
+/* Hero Marquee Strip */
+.hero-marquee-bar {
+  border-top: 1px solid var(--tint-teal-14);
+  background-color: var(--surface-marquee);
+  padding-block: 0.95rem;
+  overflow: hidden;
+  position: relative;
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 2.5rem;
+  animation: dnaMarquee 34s linear infinite;
+}
+.marquee-track--reverse {
+  animation-direction: reverse;
+  animation-duration: 42s;
+}
+.marquee-bar:hover .marquee-track,
+.hero-marquee-bar:hover .marquee-track {
+  animation-play-state: paused;
+}
+@keyframes dnaMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.5rem;
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.marquee-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--aqua-deep);
+}
+
+/* 02 ABOUT */
+.about-photo-stack {
+  position: relative;
+  padding-bottom: 3.5rem;
+}
+.about-photo-main {
+  width: 82%;
+  aspect-ratio: 4 / 5;
+}
+.about-photo-overlap {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 48%;
+  aspect-ratio: 4 / 3;
+  border: 6px solid var(--paper);
+  box-shadow: var(--shadow-card-lg);
+}
+.mission-statement {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.5vw, 2.15rem);
+  line-height: 1.25;
+}
+.team-scroll-strip {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 1rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--ink-2) transparent;
+}
+.team-card {
+  --on-surface: var(--paper);
+  --on-surface-muted: var(--muted-on-ink);
+  --on-surface-accent: var(--aqua);
+  flex: 0 0 clamp(250px, 28vw, 310px);
+  scroll-snap-align: start;
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--ink);
+  color: var(--paper);
+}
+.team-card__img {
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  object-fit: cover;
+}
+.team-card__body {
+  padding: 1.15rem 1.25rem;
+}
+.team-card__bio {
+  font-size: 0.86rem;
+  color: var(--muted-on-ink);
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.35s ease, margin-top 0.3s ease;
+}
+.team-card:hover .team-card__bio,
+.team-card:focus-within .team-card__bio,
+.team-card.is-expanded .team-card__bio {
+  max-height: 140px;
+  opacity: 1;
+  margin-top: 0.65rem;
+}
+
+/* 03 SERVICES SHOWPIECE ("THREE STRANDS, ONE HELIX" — PURE CLEAN WHITE & BLUE) */
+.strands-rail {
+  position: sticky;
+  top: calc(var(--nav-height) + 2rem);
+  padding-right: 1rem;
+}
+.strand-indicator-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.strand-indicator {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted-on-ink);
+  opacity: 0.6;
+  transition: opacity 0.25s ease, color 0.25s ease, transform 0.25s ease;
+  text-decoration: none;
+  background: transparent;
+  border: none;
+  padding: 0.35rem 0;
+  text-align: left;
+  cursor: pointer;
+}
+.surface-paper .strand-indicator {
+  color: var(--muted);
+  opacity: 0.72;
+}
+.strand-indicator.is-active {
+  opacity: 1;
+  color: var(--paper);
+  font-weight: 600;
+}
+.surface-paper .strand-indicator.is-active {
+  color: var(--ink);
+  transform: translateX(4px);
+}
+.strand-indicator__dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Clean Segmented Tabs for Option A Services Showcase */
+.services-tab-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--hairline-paper);
+  margin-bottom: 2.25rem;
+}
+.services-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.62rem 1.15rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--hairline-paper);
+  background-color: var(--paper);
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.28s ease;
+}
+.services-tab-btn:hover {
+  border-color: var(--aqua-deep);
+  color: var(--ink);
+}
+.services-tab-btn.is-active {
+  background: var(--cta-gradient);
+  border-color: transparent;
+  color: var(--paper);
+}
+.services-tab-btn__num {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  opacity: 0.75;
+}
+
+/* Minimalist Open 8-Step RCM Claim Stepper (No heavy dark boxes) */
+.claim-stepper {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.15rem 1rem;
+  position: relative;
+  margin-block: 1.75rem 1.5rem;
+}
+@media (max-width: 991.98px) {
+  .claim-stepper { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 575.98px) {
+  .claim-stepper { grid-template-columns: 1fr; }
+}
+.claim-step-btn {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.65rem 0.5rem;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid var(--tint-ink-10);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.25s ease;
+}
+.claim-step-btn:hover,
+.claim-step-btn:focus-visible {
+  border-bottom-color: var(--tint-teal-50);
+}
+.claim-step-btn.is-active {
+  border-bottom-color: var(--aqua-deep);
+}
+.claim-step-btn__num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  background-color: var(--paper-2);
+  color: var(--aqua-deep);
+  border: 1px solid var(--tint-teal-22);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+.claim-step-btn.is-active .claim-step-btn__num {
+  background-color: var(--aqua-deep);
+  color: var(--paper);
+  border-color: var(--aqua-deep);
+}
+.claim-step-btn__title {
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+/* Clean 3-column RCM Capability Hairline List */
+.rcm-capability-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55rem 1.75rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+@media (max-width: 767.98px) {
+  .rcm-capability-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 479.98px) {
+  .rcm-capability-list { grid-template-columns: 1fr; }
+}
+.rcm-capability-list li {
+  font-size: 0.88rem;
+  color: var(--muted);
+  padding-block: 0.42rem;
+  border-bottom: 1px solid var(--tint-ink-08);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.rcm-capability-list li::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--aqua-deep);
+  flex-shrink: 0;
+}
+
+/* Surface-Paper Overrides for Claim Detail & RPM Clinical Sheet */
+.surface-paper .claim-detail-panel {
+  background-color: var(--paper-2);
+  border: 1px solid var(--tint-teal-18);
+  color: var(--ink);
+}
+.surface-paper .rpm-mock {
+  background-color: var(--paper-2);
+  border: 1px solid var(--tint-ink-12);
+  color: var(--ink);
+}
+.surface-paper .rpm-tab-btn {
+  border-color: var(--tint-ink-18);
+  color: var(--muted);
+  background-color: var(--paper);
+}
+.surface-paper .rpm-tab-btn.is-active {
+  background-color: var(--aqua-deep);
+  border-color: var(--aqua-deep);
+  color: var(--paper);
+}
+.surface-paper .rpm-tile {
+  background-color: var(--paper);
+  border: 1px solid var(--tint-ink-10);
+  color: var(--ink);
+}
+.surface-paper .rpm-tile.is-alert {
+  border-color: var(--gold);
+  background-color: var(--gold-soft-bg);
+}
+.surface-paper .rpm-alert-row {
+  background-color: var(--paper);
+  border: 1px solid var(--tint-ink-08);
+  border-left: 3px solid var(--aqua-deep);
+  color: var(--ink);
+}
+.surface-paper .rpm-alert-row.is-amber {
+  border-left-color: var(--gold);
+  background-color: var(--gold-soft-bg);
+}
+.surface-paper .rpm-journey-step {
+  background-color: var(--paper-2);
+  border: 1px solid var(--tint-ink-08);
+  color: var(--ink);
+}
+
+/* Interactive CCM Care Plan Sheet */
+.ccm-step-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.ccm-selector-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  text-align: left;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background-color: transparent;
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.ccm-selector-btn:hover {
+  background-color: var(--paper-2);
+  color: var(--ink);
+}
+.ccm-selector-btn.is-active {
+  background-color: var(--paper-2);
+  border-color: var(--tint-teal-22);
+  color: var(--ink);
+}
+.ccm-sheet {
+  background-color: var(--paper-2);
+  border: 1px solid var(--tint-ink-12);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  height: 100%;
+}
+.surface-paper .ccm-meta-grid {
+  border-top-color: var(--tint-ink-12);
+}
+.surface-paper .ccm-meta-cell strong {
+  color: var(--aqua-deep);
+}
+
+/* Clean 3-Column Patient Access Cards */
+.access-grid-card {
+  background-color: var(--paper);
+  border: 1px solid var(--tint-ink-10);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.25s ease, transform 0.25s var(--ease-out-expo);
+}
+.access-grid-card:hover {
+  border-color: var(--aqua-deep);
+  transform: translateY(-3px);
+}
+.access-grid-card__media {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+.access-grid-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.service-stage {
+  padding-block: 3.5rem;
+  border-top: 1px solid var(--hairline-ink);
+}
+.service-stage:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+/* A) RCM Claim Journey 8-node chain */
+.claim-chain-wrap {
+  position: relative;
+  margin-block: 2rem;
+}
+.claim-chain {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+  position: relative;
+}
+@media (max-width: 991.98px) {
+  .claim-chain {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 575.98px) {
+  .claim-chain {
+    grid-template-columns: 1fr;
+  }
+}
+.claim-node {
+  position: relative;
+  text-align: left;
+  padding: 1rem 1.05rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--glass-ink-card);
+  border: 1px solid var(--hairline-ink);
+  color: var(--paper);
+  transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
+  cursor: pointer;
+}
+.claim-node:hover,
+.claim-node:focus-visible,
+.claim-node.is-active {
+  border-color: var(--aqua);
+  background-color: var(--tint-aqua-14);
+  transform: translateY(-2px);
+}
+.claim-node.has-token {
+  box-shadow: 0 0 0 1px var(--aqua), 0 0 22px var(--tint-aqua-28);
+}
+.claim-node__step {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--aqua);
+  letter-spacing: 0.1em;
+}
+.claim-node__title {
+  font-size: 0.92rem;
+  font-weight: 600;
+  margin-top: 0.35rem;
+  line-height: 1.35;
+}
+.claim-detail-panel {
+  margin-top: 1.25rem;
+  padding: 1.4rem 1.6rem;
+  border-radius: var(--radius-md);
+  background-color: var(--ink-2);
+  border: 1px solid var(--tint-aqua-35);
+}
+
+.capability-pill {
+  display: inline-block;
+  padding: 0.38rem 0.85rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--hairline-ink);
+  font-size: 0.82rem;
+  color: var(--sage);
+  background-color: var(--glass-ink-subtle);
+}
+
+/* B) RPM "A Patient's Day" Dashboard Mock */
+.rpm-mock {
+  background-color: var(--ink-deep);
+  border: 1px solid var(--tint-sage-22);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  margin-block: 1.75rem;
+}
+.rpm-tab-btn {
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--hairline-ink);
+  background: transparent;
+  color: var(--muted-on-ink);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.rpm-tab-btn.is-active {
+  background-color: var(--tint-aqua-18);
+  border-color: var(--aqua);
+  color: var(--paper);
+}
+.rpm-tile {
+  background-color: var(--ink-2);
+  border: 1px solid var(--hairline-ink);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+  height: 100%;
+  transition: border-color 0.35s ease, background-color 0.35s ease;
+}
+.rpm-tile.is-alert {
+  border-color: var(--gold);
+  background-color: var(--tint-amber-12);
+}
+.rpm-alert-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--glass-ink-subtle);
+  border-left: 3px solid var(--aqua);
+  font-size: 0.86rem;
+}
+.rpm-alert-row.is-amber {
+  border-left-color: var(--gold);
+  background-color: var(--tint-amber-12);
+}
+.rpm-journey-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+.rpm-journey-step {
+  padding: 0.45rem 0.8rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--glass-ink-step);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--sage);
+}
+
+/* C) CCM Vertical Care Plan Timeline */
+.ccm-timeline {
+  position: relative;
+  padding-left: 2.25rem;
+  margin-block: 2rem;
+}
+.ccm-timeline__track {
+  position: absolute;
+  left: 9px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: var(--tint-amber-22);
+}
+.ccm-timeline__fill {
+  position: absolute;
+  left: 9px;
+  top: 0;
+  width: 2px;
+  height: 0%;
+  background-color: var(--gold);
+}
+.ccm-step {
+  position: relative;
+  padding-bottom: 1.75rem;
+}
+.ccm-step::before {
+  content: "";
+  position: absolute;
+  left: -2.25rem;
+  top: 0.35rem;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: var(--ink);
+  border: 2px solid var(--gold);
+}
+.ccm-card {
+  background-color: var(--ink-2);
+  border: 1px solid var(--tint-amber-28);
+  border-radius: var(--radius-sm);
+  padding: 1.25rem;
+}
+
+/* D) Secondary Services Snap Carousel */
+.secondary-carousel {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 1rem;
+  cursor: grab;
+}
+.secondary-carousel:active {
+  cursor: grabbing;
+}
+.secondary-card {
+  flex: 0 0 min(86vw, 430px);
+  scroll-snap-align: start;
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--ink-2);
+  border: 1px solid var(--hairline-ink);
+  display: flex;
+  flex-direction: column;
+}
+.secondary-card__media {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+.secondary-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.secondary-card:hover .secondary-card__media img {
+  transform: scale(1.04);
+}
+.secondary-card__content {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* 04 INTEGRATED SOLUTIONS */
+.need-chip {
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--tint-ink-25);
+  background: transparent;
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.need-chip.is-active,
+.need-chip:hover {
+  background-color: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+.strand-card {
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--hairline-paper);
+  background-color: var(--glass-paper-soft);
+  transition: transform 0.3s ease, border-color 0.3s ease, opacity 0.3s ease;
+}
+.strand-card.is-dimmed {
+  opacity: 0.45;
+}
+.strand-card.is-highlighted {
+  border-color: var(--ink);
+  background-color: var(--paper);
+  transform: translateY(-3px);
+}
+
+/* 05 FIND YOUR FIT QUIZ */
+.quiz-box {
+  background-color: var(--ink-2);
+  border: 1px solid var(--hairline-ink);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+.quiz-progress {
+  height: 4px;
+  border-radius: var(--radius-pill);
+  background-color: var(--tint-sage-16);
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+.quiz-progress__bar {
+  height: 100%;
+  background-color: var(--aqua);
+  transition: width 0.4s var(--ease-out-expo);
+}
+.quiz-option {
+  width: 100%;
+  text-align: left;
+  padding: 1.15rem 1.3rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--hairline-ink);
+  background-color: var(--tint-ink-55);
+  color: var(--paper);
+  font-size: 0.98rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+.quiz-option:hover,
+.quiz-option:focus-visible,
+.quiz-option.is-selected {
+  border-color: var(--aqua);
+  background-color: var(--tint-aqua-14);
+}
+
+/* 06 SAVINGS ESTIMATOR */
+.dna-range {
+  width: 100%;
+  accent-color: var(--ink);
+  height: 6px;
+  cursor: pointer;
+}
+.estimator-chart-box {
+  background-color: var(--paper);
+  border: 1px solid var(--hairline-paper);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+}
+
+/* 07 INDUSTRIES SERVED */
+.industries-stage {
+  position: relative;
+  overflow: hidden;
+}
+.industry-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.35rem;
+  border-bottom: 1px solid var(--hairline-ink);
+  cursor: pointer;
+  background: transparent;
+  border-left: none;
+  border-right: none;
+  border-top: none;
+  width: 100%;
+  text-align: left;
+  color: var(--paper);
+  transition: padding-left 0.35s var(--ease-out-expo), color 0.25s ease;
+}
+.industry-row:hover,
+.industry-row:focus-visible,
+.industry-row.is-active {
+  padding-left: 1rem;
+  color: var(--aqua);
+}
+.industry-row__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3.3vw, 2.8rem);
+  line-height: 1.1;
+}
+.industry-row__note {
+  font-size: 0.92rem;
+  color: var(--muted-on-ink);
+  max-width: 44ch;
+}
+.industry-preview-frame {
+  position: sticky;
+  top: calc(var(--nav-height) + 2rem);
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius-arch);
+  overflow: hidden;
+  border: 1px solid var(--hairline-ink);
+}
+.industry-preview-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.35s ease;
+}
+
+/* 08 TECHNOLOGY EHR MARQUEES */
+.ehr-wordmark {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.4vw, 2rem);
+  color: var(--ink);
+  padding: 0.6rem 1.75rem;
+  border: 1px solid var(--hairline-paper);
+  border-radius: var(--radius-pill);
+  background-color: var(--glass-paper-top);
+  white-space: nowrap;
+}
+
+/* 09 WHY CHOOSE US */
+.why-row {
+  padding-block: 1.45rem;
+  border-bottom: 1px solid var(--hairline-ink);
+  display: grid;
+  grid-template-columns: 60px 1fr 1.2fr;
+  gap: 1rem 2rem;
+  align-items: baseline;
+}
+@media (max-width: 767.98px) {
+  .why-row {
+    grid-template-columns: 1fr;
+    gap: 0.45rem;
+  }
+}
+
+/* 10 CASE STUDIES */
+.case-card {
+  background-color: var(--paper);
+  border: 1px solid var(--hairline-paper);
+  border-radius: var(--radius-md);
+  padding: 1.65rem;
+  height: 100%;
+}
+
+/* 14 CONTACT & BOOKING */
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+@media (max-width: 575.98px) {
+  .slot-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.slot-btn {
+  padding: 0.6rem 0.5rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--hairline-paper);
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.slot-btn.is-selected,
+.slot-btn:hover {
+  background-color: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
+.dna-input,
+.dna-select,
+.dna-textarea {
+  width: 100%;
+  padding: 0.82rem 1rem;
+  border-radius: var(--radius-xs);
+  border: 1.5px solid var(--tint-ink-22);
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  transition: border-color 0.2s ease;
+}
+.dna-input:focus,
+.dna-select:focus,
+.dna-textarea:focus {
+  border-color: var(--ink);
+  outline: none;
+}
+
+/* Inner Service Pages Hero Tints */
+.service-hero--rcm {
+  background: var(--banner-glow-aqua);
+}
+.service-hero--rpm {
+  background: var(--banner-glow-teal);
+}
+.service-hero--ccm {
+  background: var(--banner-glow-amber);
+}
+.service-hero--support {
+  background: var(--banner-glow-sage);
+}
+
+.boundary-box {
+  border-left: 3px solid var(--aqua-deep);
+  background-color: var(--tint-teal-06);
+  padding: 1.5rem 1.75rem;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+/* Editorial Pillar Cards (About Section) */
+.pillar-card {
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  background-color: var(--paper);
+  border: 1px solid var(--hairline-paper);
+  border-top: 3px solid var(--aqua-deep);
+  height: 100%;
+  transition: transform 0.25s var(--ease-out-expo), box-shadow 0.25s ease;
+}
+.pillar-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card-sm);
+}
+
+/* CCM Care Plan Structured Rows */
+.ccm-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--hairline-ink);
+}
+@media (max-width: 767.98px) {
+  .ccm-meta-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.ccm-meta-cell strong {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--aqua);
+  margin-bottom: 0.2rem;
+}
+
+/* AI Draft vs Human Verification Cards */
+.ai-workflow-card {
+  background-color: var(--ink-2);
+  border: 1px solid var(--hairline-ink);
+  border-radius: var(--radius-md);
+  padding: 1.35rem 1.5rem;
+  transition: border-color 0.25s ease;
+}
+.ai-workflow-card:hover {
+  border-color: var(--tint-aqua-50);
+}
+.ai-badge-draft {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.24rem 0.65rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background-color: var(--tint-amber-16);
+  color: var(--gold-on-ink);
+  border: 1px solid var(--tint-amber-35);
+}
+.ai-badge-human {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.24rem 0.65rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background-color: var(--tint-aqua-16);
+  color: var(--sage);
+  border: 1px solid var(--tint-aqua-42);
+}
+
+/* Security Vault Cards */
+.security-card {
+  background-color: var(--paper-2);
+  border: 1px solid var(--hairline-paper);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  height: 100%;
+  transition: border-color 0.25s ease, transform 0.25s var(--ease-out-expo);
+}
+.security-card:hover {
+  border-color: var(--aqua-deep);
+  transform: translateY(-2px);
+}
+
+/* Additional Modules Architectural Index Grid */
+.addon-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+@media (max-width: 1199.98px) {
+  .addon-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 767.98px) {
+  .addon-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 479.98px) {
+  .addon-grid { grid-template-columns: 1fr; }
+}
+.addon-tile {
+  padding: 1rem 1.05rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--glass-ink-card);
+  border: 1px solid var(--hairline-ink);
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+.addon-tile:hover {
+  border-color: var(--aqua);
+  background-color: var(--tint-aqua-12);
+}

@@ -1,0 +1,198 @@
+:root {
+  /* ==========================================================================
+     CORE BRAND PALETTE — Derived & Blended Directly from New DNA Carelink Logo
+     Logo Navy: #143A5F | Logo Teal: #1D6C73 / #3AB0B8 | Crisp Clinical White
+     ========================================================================== */
+  --ink: #143A5F;              /* Exact Logo Deep Navy */
+  --ink-2: #1C4974;            /* Smooth Elevated Clinical Navy */
+  --ink-deep: #0F2D4B;         /* Deep Navy Surface (cards / dark panels) */
+  --ink-rgb: 20, 58, 95;
+  --ink-2-rgb: 28, 73, 116;
+
+  --paper: #FFFFFF;            /* Crisp Clinical White */
+  --paper-2: #F2F7F9;          /* Soft Logo-Tinted Coastal Mist */
+  --paper-rgb: 255, 255, 255;
+  --paper-2-rgb: 242, 247, 249;
+
+  --sage: #D5ECEE;             /* Soft Blended Logo-Teal Ice */
+  --sage-rgb: 213, 236, 238;
+  --surface-marquee: #EAF4F6;  /* Airy Marquee Ribbon Tint */
+
+  --aqua: #3AB0B8;             /* Luminous Companion Logo Teal (dark surfaces & highlights) */
+  --aqua-mid: #1D6C73;         /* Exact Logo Primary Oceanic Teal */
+  --aqua-deep: #1D6C73;        /* AA-Compliant Core Logo Teal (>5.9:1 on white) */
+  --aqua-rgb: 58, 176, 184;
+  --aqua-mid-rgb: 29, 108, 115;
+  --aqua-deep-rgb: 29, 108, 115;
+
+  --coral: #1D6C73;            /* Primary Brand Teal Fallback */
+  --coral-hover: #17565C;      /* Deep Blended Teal Hover */
+  --muted: #3D556C;            /* Cool Navy-Slate (>7.5:1 on white) */
+  --muted-on-ink: #D1E6E9;     /* Crisp Mist-Teal Slate (>9.6:1 on #143A5F) */
+
+  /* Warm Clinical Amber Accent (Alert States Only) */
+  --gold: #C98A1A;
+  --gold-on-ink: #F2CD7E;
+  --gold-text-dark: #8A5D0A;
+  --gold-soft-bg: #FCF6E8;
+  --gold-rgb: 201, 138, 26;
+
+  /* Smooth Logo-Blended Gradients */
+  --cta-gradient: linear-gradient(135deg, #143A5F 0%, #19546A 52%, #1D6C73 100%);
+  --cta-gradient-hover: linear-gradient(135deg, #1C4974 0%, #1D6C73 50%, #2B8D96 100%);
+  --surface-ink-gradient: linear-gradient(160deg, var(--ink) 0%, var(--ink-2) 100%);
+  --hero-scrim-desktop: linear-gradient(
+    94deg,
+    rgba(var(--paper-rgb), 0.96) 0%,
+    rgba(var(--paper-rgb), 0.88) 32%,
+    rgba(var(--paper-2-rgb), 0.44) 48%,
+    rgba(var(--paper-rgb), 0) 62%
+  );
+  --hero-scrim-mobile: linear-gradient(
+    180deg,
+    rgba(var(--paper-rgb), 0.96) 0%,
+    rgba(var(--paper-2-rgb), 0.90) 65%,
+    rgba(var(--paper-2-rgb), 0.84) 100%
+  );
+  --banner-glow-aqua: radial-gradient(circle at 80% 30%, rgba(var(--aqua-rgb), 0.18), transparent 56%), var(--ink);
+  --banner-glow-teal: radial-gradient(circle at 80% 30%, rgba(var(--aqua-mid-rgb), 0.2), transparent 56%), var(--ink);
+  --banner-glow-amber: radial-gradient(circle at 80% 30%, rgba(var(--gold-rgb), 0.16), transparent 56%), var(--ink);
+  --banner-glow-sage: radial-gradient(circle at 80% 30%, rgba(var(--sage-rgb), 0.16), transparent 56%), var(--ink);
+  --numeral-gradient-paper: linear-gradient(135deg, var(--ink) 0%, var(--aqua-mid) 72%, var(--aqua) 100%);
+  --numeral-gradient-ink: linear-gradient(135deg, var(--paper) 0%, var(--aqua) 65%, var(--sage) 100%);
+
+  /* Semantic Surface, Glass & Hairline Tokens */
+  --surface-ink: var(--ink);
+  --surface-ink-alt: var(--ink-2);
+  --surface-paper: var(--paper);
+  --surface-paper-alt: var(--paper-2);
+  --hairline-ink: rgba(var(--sage-rgb), 0.18);
+  --hairline-paper: rgba(var(--ink-rgb), 0.11);
+
+  --glass-paper-top: rgba(var(--paper-rgb), 0.62);
+  --glass-paper-scrolled: rgba(var(--paper-rgb), 0.78);
+  --glass-paper-soft: rgba(var(--paper-rgb), 0.58);
+  --glass-paper-inset: rgba(var(--paper-rgb), 0.68);
+  --glass-ink-scrolled: rgba(var(--ink-rgb), 0.84);
+  --glass-ink-card: rgba(var(--ink-2-rgb), 0.62);
+  --glass-ink-subtle: rgba(var(--paper-rgb), 0.035);
+  --glass-ink-step: rgba(var(--paper-rgb), 0.05);
+
+  /* Translucent Ink & Accent Tints */
+  --tint-ink-06: rgba(var(--ink-rgb), 0.06);
+  --tint-ink-08: rgba(var(--ink-rgb), 0.08);
+  --tint-ink-10: rgba(var(--ink-rgb), 0.1);
+  --tint-ink-12: rgba(var(--ink-rgb), 0.12);
+  --tint-ink-18: rgba(var(--ink-rgb), 0.18);
+  --tint-ink-22: rgba(var(--ink-rgb), 0.22);
+  --tint-ink-25: rgba(var(--ink-rgb), 0.25);
+  --tint-ink-30: rgba(var(--ink-rgb), 0.3);
+  --tint-ink-55: rgba(var(--ink-rgb), 0.58);
+
+  --tint-aqua-08: rgba(var(--aqua-rgb), 0.08);
+  --tint-aqua-10: rgba(var(--aqua-rgb), 0.1);
+  --tint-aqua-12: rgba(var(--aqua-rgb), 0.12);
+  --tint-aqua-14: rgba(var(--aqua-rgb), 0.14);
+  --tint-aqua-16: rgba(var(--aqua-rgb), 0.16);
+  --tint-aqua-18: rgba(var(--aqua-rgb), 0.18);
+  --tint-aqua-22: rgba(var(--aqua-rgb), 0.22);
+  --tint-aqua-28: rgba(var(--aqua-rgb), 0.28);
+  --tint-aqua-35: rgba(var(--aqua-rgb), 0.35);
+  --tint-aqua-42: rgba(var(--aqua-rgb), 0.42);
+  --tint-aqua-50: rgba(var(--aqua-rgb), 0.5);
+
+  --tint-teal-06: rgba(var(--aqua-deep-rgb), 0.06);
+  --tint-teal-08: rgba(var(--aqua-deep-rgb), 0.08);
+  --tint-teal-14: rgba(var(--aqua-deep-rgb), 0.14);
+  --tint-teal-18: rgba(var(--aqua-deep-rgb), 0.18);
+  --tint-teal-22: rgba(var(--aqua-deep-rgb), 0.22);
+  --tint-teal-28: rgba(var(--aqua-deep-rgb), 0.28);
+  --tint-teal-50: rgba(var(--aqua-mid-rgb), 0.5);
+  --tint-teal-65: rgba(var(--aqua-deep-rgb), 0.65);
+
+  --tint-sage-16: rgba(var(--sage-rgb), 0.16);
+  --tint-sage-22: rgba(var(--sage-rgb), 0.22);
+  --tint-sage-25: rgba(var(--sage-rgb), 0.25);
+  --tint-sage-42: rgba(var(--sage-rgb), 0.42);
+
+  --tint-amber-12: rgba(var(--gold-rgb), 0.12);
+  --tint-amber-16: rgba(var(--gold-rgb), 0.16);
+  --tint-amber-22: rgba(var(--gold-rgb), 0.22);
+  --tint-amber-28: rgba(var(--gold-rgb), 0.28);
+  --tint-amber-35: rgba(var(--gold-rgb), 0.35);
+
+  /* Smooth Elevation Shadows */
+  --shadow-nav-light: 0 12px 32px rgba(var(--ink-rgb), 0.08), inset 0 -1px 0 var(--glass-paper-inset);
+  --shadow-nav-dark: 0 12px 32px rgba(var(--ink-rgb), 0.28);
+  --shadow-dropdown: 0 24px 48px rgba(var(--ink-rgb), 0.26);
+  --shadow-btn: 0 6px 18px rgba(var(--ink-rgb), 0.16);
+  --shadow-btn-hover: 0 10px 24px rgba(var(--aqua-deep-rgb), 0.26);
+  --shadow-card-sm: 0 14px 30px rgba(var(--ink-rgb), 0.07);
+  --shadow-card-lg: 0 20px 44px rgba(var(--ink-rgb), 0.13);
+  --shadow-fab: 0 12px 28px rgba(var(--ink-rgb), 0.24);
+
+  --shadow-modal: 0 28px 64px rgba(var(--ink-rgb), 0.28);
+  --modal-backdrop: rgba(var(--ink-rgb), 0.56);
+  --preloader-bg: radial-gradient(circle at 50% 42%, rgba(var(--aqua-rgb), 0.16), transparent 56%), var(--ink-deep);
+  --preloader-ring-arc: conic-gradient(from 0deg, transparent 0deg, var(--aqua) 115deg, var(--aqua-mid) 225deg, transparent 280deg);
+  --preloader-bar-track: rgba(var(--sage-rgb), 0.16);
+  --preloader-bar-fill: linear-gradient(90deg, var(--aqua-mid) 0%, var(--aqua) 58%, var(--paper) 100%);
+  --preloader-badge-shadow: 0 22px 54px rgba(var(--ink-rgb), 0.45), 0 0 0 1px rgba(var(--paper-rgb), 0.14);
+
+  /* Typography */
+  --font-display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: var(--font-sans);
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Fluid Type Scale */
+  --fs-display: clamp(2.5rem, 4.8vw, 4.1rem);
+  --fs-h1: clamp(2.1rem, 3.6vw, 3.15rem);
+  --fs-h2: clamp(1.7rem, 2.7vw, 2.45rem);
+  --fs-h3: clamp(1.25rem, 1.7vw, 1.65rem);
+  --fs-h4: clamp(1.06rem, 1.3vw, 1.2rem);
+  --fs-lead: clamp(1.04rem, 1.25vw, 1.22rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-mono: clamp(0.84rem, 1.05vw, 0.96rem);
+
+  /* Semantic Type Aliases */
+  --text-display: var(--fs-display);
+  --text-h2: var(--fs-h2);
+  --text-h3: var(--fs-h3);
+  --text-h4: var(--fs-h4);
+  --text-body: var(--fs-body);
+  --text-sm: var(--fs-small);
+  --text-mono: var(--fs-mono);
+
+  /* Spacing & Layout */
+  --section-py: clamp(3.5rem, 5.5vw, 5.75rem);
+  --container-max: 1360px;
+  --nav-height: 78px;
+
+  /* Radii (Editorial — crisp with organic photo arches) */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --radius-arch: 220px 220px 18px 18px;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --t-fast: 0.22s;
+  --t-med: 0.45s;
+  --t-slow: 0.8s;
+
+  /* Z-index Scale */
+  --z-grain: 90;
+  --z-progress: 95;
+  --z-navbar: 100;
+  --z-dropdown: 110;
+  --z-transition: 150;
+  --z-skip: 300;
+  --z-modal: 1060;
+  --z-cursor: 1100;
+  --z-preloader: 1200;
+}

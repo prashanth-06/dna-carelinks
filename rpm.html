@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remote Patient Monitoring (RPM) | DNA Carelinks</title>
+  <meta name="description" content="Remote Patient Monitoring (RPM) workflow support: patient onboarding, connected device setup, vital reading collection, alert routing, adherence outreach, and monthly reporting.">
+  <meta property="og:title" content="Remote Patient Monitoring (RPM) | DNA Carelinks">
+  <meta property="og:description" content="Connected vitals monitoring workflows that improve between-visit visibility without replacing clinician judgment.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..500&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="surface-ink">
+  <div id="dna-preloader" class="dna-preloader" aria-hidden="true">
+    <div class="dna-preloader__stage">
+      <div class="dna-preloader__crest">
+        <div class="dna-preloader__medallion">
+          <img class="dna-preloader__logo" src="images/dna-logo-exact.png" width="1142" height="560" alt="">
+        </div>
+      </div>
+      <div class="dna-preloader__meta">
+        <div class="dna-preloader__track">
+          <div class="dna-preloader__fill" id="dna-preloader-fill"></div>
+        </div>
+        <div class="dna-preloader__row">
+          <span>Healthcare Operations</span>
+          <span class="dna-preloader__pct mono-num" id="dna-preloader-pct">00%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="custom-cursor" aria-hidden="true"><div class="custom-cursor__dot"></div><div class="custom-cursor__ring"></div></div>
+  <div class="page-wipe" aria-hidden="true"><svg class="page-wipe__ring" viewBox="0 0 64 64" fill="none"><circle cx="25" cy="32" r="12" stroke="var(--aqua)" stroke-width="3"/><circle cx="39" cy="32" r="12" stroke="var(--aqua-mid)" stroke-width="3"/></svg></div>
+
+  <header>
+    <nav class="navbar navbar-expand-lg dna-nav" aria-label="Primary navigation">
+      <div class="container-editorial d-flex align-items-center justify-content-between position-relative">
+        <a class="navbar-brand dna-logo" href="index.html" aria-label="DNA Carelinks home"><img class="dna-logo__img" src="images/dna-logo-exact.png" width="1142" height="560" alt="DNA Carelinks"></a>
+        <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#dnaMobileNav" aria-controls="dnaMobileNav" aria-label="Open navigation menu">Menu</button>
+        <div class="collapse navbar-collapse justify-content-center d-none d-lg-flex">
+          <ul class="navbar-nav align-items-center gap-1">
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="industries.html">Industries</a></li>
+            <li class="nav-item"><a class="nav-link" href="technology.html">Technology</a></li>
+            <li class="nav-item"><a class="nav-link" href="case-studies.html">Case Studies</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="d-none d-lg-block"><a href="contact.html?service=RPM" class="btn-dna btn-dna--coral btn-dna--sm magnetic-btn"><span>Request an assessment</span></a></div>
+      </div>
+    </nav>
+    <div class="offcanvas offcanvas-end dna-offcanvas" tabindex="-1" id="dnaMobileNav" aria-labelledby="dnaMobileNavLabel">
+      <div class="offcanvas-header px-4 pt-4"><span id="dnaMobileNavLabel" class="mono-label" style="color:var(--aqua);">DNA Carelinks</span><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div>
+      <div class="offcanvas-body px-4"><ul class="navbar-nav gap-1"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="services.html">All Services</a></li><li class="nav-item"><a class="nav-link" href="rcm.html">RCM</a></li><li class="nav-item"><a class="nav-link" href="ccm.html">CCM</a></li><li class="nav-item"><a class="nav-link" href="contact.html?service=RPM">Request Assessment</a></li></ul></div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="editorial-section service-hero--rpm" style="padding-top: calc(var(--nav-height) + 4rem);">
+      <div class="container-editorial">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-7">
+            <p class="mono-label mb-3" style="color: var(--aqua);">Strand 02 &middot; Remote Patient Monitoring</p>
+            <h1 class="display-headline mb-4" style="font-size: clamp(2.4rem, 4.8vw, 4.4rem);">Connected vitals and <em>structured</em> outreach.</h1>
+            <p class="text-muted-editorial mb-4" style="max-width: 58ch;">
+              Remote Patient Monitoring uses approved connected devices to capture health readings outside the clinic and surface them to an authorized care team. RPM complements clinical care and does not replace clinician judgment.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="contact.html?service=RPM" class="btn-dna btn-dna--coral magnetic-btn">Request an assessment</a>
+              <a href="#rpm-dashboard" class="btn-dna btn-dna--ghost-ink">Explore monitoring workflow &darr;</a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="photo-editorial" style="aspect-ratio: 16/10;">
+              <img src="images/rpm-glucose.jpg" width="1000" height="667" alt="Patient hands holding a connected blood glucose meter">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="editorial-section surface-paper">
+      <div class="container-editorial">
+        <span class="mono-label d-block mb-2" style="color: var(--coral-hover);">Scope &amp; Service Areas</span>
+        <h2 class="section-headline mb-5">What RPM <em>covers</em>.</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4"><div class="pt-3 hairline-top"><h3 class="h6">Patient onboarding &amp; consent</h3><p class="small text-muted-editorial mb-0">Coordinate enrollment, explain the monitoring workflow, and record consent where required.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="pt-3 hairline-top"><h3 class="h6">Device setup &amp; education</h3><p class="small text-muted-editorial mb-0">Support initial setup and basic troubleshooting for blood-pressure cuffs, glucose meters, scales, and pulse oximeters.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="pt-3 hairline-top"><h3 class="h6">Reading collection &amp; transmission</h3><p class="small text-muted-editorial mb-0">Receive readings through approved devices with timestamps, units, and source metadata.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="pt-3 hairline-top"><h3 class="h6">Trend &amp; dashboard review</h3><p class="small text-muted-editorial mb-0">Display longitudinal readings so authorized staff can review trends against clinician-defined parameters.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="pt-3 hairline-top"><h3 class="h6">Threshold-based alerts</h3><p class="small text-muted-editorial mb-0">Configure alerts under clinical protocols, label reasons clearly, and route them to the designated review queue.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="pt-3 hairline-top"><h3 class="h6">Missing-reading &amp; adherence follow-up</h3><p class="small text-muted-editorial mb-0">Identify expected readings that have not arrived and reach out according to your practice outreach cadence.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="pt-3 hairline-top"><h3 class="h6">Clinical review &amp; escalation</h3><p class="small text-muted-editorial mb-0">Document review, contact attempts, escalation, and resolution according to clinician-approved protocols.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="pt-3 hairline-top"><h3 class="h6">Patient engagement</h3><p class="small text-muted-editorial mb-0">Provide approved reminders and plain-language device instructions to sustain participation.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="pt-3 hairline-top"><h3 class="h6">Monthly summaries &amp; reporting</h3><p class="small text-muted-editorial mb-0">Compile operational summaries of readings received, unresolved flags, and documented outreach.</p></div></div>
+          <div class="col-md-6 col-lg-4"><div class="pt-3 hairline-top"><h3 class="h6">Device &amp; data quality</h3><p class="small text-muted-editorial mb-0">Track battery, cellular connectivity, incomplete transmissions, and replacement requests.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rpm-dashboard" class="editorial-section surface-ink">
+      <div class="container-editorial">
+        <span class="mono-label d-block mb-2" style="color: var(--aqua);">Interactive Workflow Sample</span>
+        <h2 class="section-headline mb-4">Typical RPM <em>journey</em>.</h2>
+
+        <div class="rpm-mock">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3 pb-2 hairline-bottom">
+            <span class="mono-label" style="color: var(--gold);">ILLUSTRATIVE SAMPLE DATA</span>
+            <div class="d-flex flex-wrap gap-2" role="tablist">
+              <button type="button" class="rpm-tab-btn is-active" data-rpm-mode="all" role="tab" aria-selected="true">All Vitals</button>
+              <button type="button" class="rpm-tab-btn" data-rpm-mode="bp" role="tab" aria-selected="false">Blood Pressure</button>
+              <button type="button" class="rpm-tab-btn" data-rpm-mode="diabetes" role="tab" aria-selected="false">Diabetes</button>
+              <button type="button" class="rpm-tab-btn" data-rpm-mode="weight" role="tab" aria-selected="false">Weight &amp; SpO2</button>
+            </div>
+          </div>
+          <div class="row g-3 mb-3">
+            <div class="col-6 col-lg-3"><div id="rpm-tile-bp" class="rpm-tile"><span class="mono-label" style="color:var(--muted-on-ink);">Blood Pressure</span><div class="d-flex align-items-baseline gap-2 mt-1 mb-2"><strong id="rpm-val-bp" class="mono-num fs-5">124/78</strong><span id="rpm-unit-bp" class="small text-muted-editorial">mmHg</span></div><div style="height:46px;"><canvas id="rpm-chart-bp"></canvas></div></div></div>
+            <div class="col-6 col-lg-3"><div id="rpm-tile-glucose" class="rpm-tile"><span class="mono-label" style="color:var(--muted-on-ink);">Diabetes / Glucose</span><div class="d-flex align-items-baseline gap-2 mt-1 mb-2"><strong id="rpm-val-glucose" class="mono-num fs-5">138</strong><span id="rpm-unit-glucose" class="small text-muted-editorial">mg/dL</span></div><div style="height:46px;"><canvas id="rpm-chart-glucose"></canvas></div></div></div>
+            <div class="col-6 col-lg-3"><div id="rpm-tile-weight" class="rpm-tile"><span class="mono-label" style="color:var(--muted-on-ink);">Weight</span><div class="d-flex align-items-baseline gap-2 mt-1 mb-2"><strong id="rpm-val-weight" class="mono-num fs-5">174.2</strong><span id="rpm-unit-weight" class="small text-muted-editorial">lbs</span></div><div style="height:46px;"><canvas id="rpm-chart-weight"></canvas></div></div></div>
+            <div class="col-6 col-lg-3"><div id="rpm-tile-spo2" class="rpm-tile"><span class="mono-label" style="color:var(--muted-on-ink);">Pulse Oximeter</span><div class="d-flex align-items-baseline gap-2 mt-1 mb-2"><strong id="rpm-val-spo2" class="mono-num fs-5">97</strong><span id="rpm-unit-spo2" class="small text-muted-editorial">%</span></div><div style="height:46px;"><canvas id="rpm-chart-spo2"></canvas></div></div></div>
+          </div>
+          <div id="rpm-live-alert" class="rpm-alert-row">
+            <span><strong class="mono-num">Queue #RPM-104</strong> &middot; Protocol threshold check</span>
+            <span id="rpm-live-status" class="mono-label" style="color:var(--gold);">Reviewed &amp; documented</span>
+          </div>
+        </div>
+
+        <div class="rpm-journey-strip">
+          <span class="rpm-journey-step">1. Enroll &amp; educate</span>
+          <span class="rpm-journey-step">2. Set up approved device</span>
+          <span class="rpm-journey-step">3. Collect &amp; transmit readings</span>
+          <span class="rpm-journey-step">4. Review trends &amp; alerts</span>
+          <span class="rpm-journey-step">5. Contact or escalate</span>
+          <span class="rpm-journey-step">6. Document action &amp; outcome</span>
+          <span class="rpm-journey-step">7. Periodic summary</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="editorial-section surface-paper">
+      <div class="container-editorial">
+        <div class="row g-5">
+          <div class="col-lg-6">
+            <span class="mono-label d-block mb-2" style="color: var(--coral-hover);">Operational Impact</span>
+            <h2 class="sub-headline mb-4">Potential value to clients.</h2>
+            <ul class="d-flex flex-column gap-3 ps-3">
+              <li>Improved visibility into selected health readings between office appointments.</li>
+              <li>A consistent workflow for missing readings, device issues, and readings requiring review.</li>
+              <li>More organized patient outreach and documentation of actions taken.</li>
+              <li>Operational participation reports that help teams plan staffing workload.</li>
+            </ul>
+          </div>
+          <div class="col-lg-6">
+            <div class="boundary-box mb-4">
+              <h3 class="h6 mb-2">Defining boundaries</h3>
+              <p class="small mb-0">Who reviews RPM alerts, expected response times, escalation pathways, and after-hours handling are agreed in writing with each client during onboarding. RPM complements clinical care and never replaces clinician judgment or emergency services.</p>
+            </div>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 pt-3 hairline-top">
+              <div class="d-flex gap-3">
+                <a href="ccm.html" class="link-draw fw-semibold">CCM</a>
+                <a href="rcm.html" class="link-draw fw-semibold">RCM</a>
+                <a href="integrated-solutions.html" class="link-draw fw-semibold">Integrated Solutions</a>
+              </div>
+              <a href="contact.html?service=RPM" class="btn-dna btn-dna--coral">Request an assessment</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dna-footer">
+    <div class="container-editorial">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="dna-logo mb-3" href="index.html" aria-label="DNA Carelinks home"><img class="dna-logo__img dna-logo__img--footer" src="images/dna-logo-exact.png" width="1142" height="560" loading="lazy" alt="DNA Carelinks"></a>
+          <p class="text-muted-editorial mt-3 mb-4" style="max-width: 34ch; font-size: 0.94rem;">
+            Healthcare operations partner aligning revenue cycle management, remote patient monitoring, chronic care
+            coordination, and patient access.
+          </p>
+          <div class="dna-footer__contact">
+            <a class="dna-footer__contact-link" href="mailto:hello@dnacarelinks.example">hello@dnacarelinks.example</a>
+            <span class="dna-footer__contact-meta">+1 (555) 014-8820 &middot; 24/7 Operations</span>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h2 class="dna-footer__heading">Core Strands</h2>
+          <ul class="dna-footer__list">
+            <li><a href="rcm.html">Revenue Cycle (RCM)</a></li>
+            <li><a href="rpm.html">Remote Monitoring (RPM)</a></li>
+            <li><a href="ccm.html">Chronic Care (CCM)</a></li>
+            <li><a href="integrated-solutions.html">Integrated Solutions</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h2 class="dna-footer__heading">Access &amp; Support</h2>
+          <ul class="dna-footer__list">
+            <li><a href="telehealth.html">Telehealth Support</a></li>
+            <li><a href="virtual-assistance.html">Healthcare Virtual Assistance</a></li>
+            <li><a href="call-center.html">Medical Call Center</a></li>
+            <li><a href="services.html">All Operational Services</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h2 class="dna-footer__heading">Company &amp; Compliance</h2>
+          <ul class="dna-footer__list">
+            <li><a href="about.html">About DNA Carelinks</a></li>
+            <li><a href="industries.html">Industries Served</a></li>
+            <li><a href="technology.html">EHR &amp; Technology</a></li>
+            <li><a href="case-studies.html">Illustrative Case Studies</a></li>
+            <li><a href="privacy.html">Privacy &amp; Security Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Service Boundaries</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="dna-footer__bottom">
+        <span>&copy; <span id="footer-year">2026</span> DNA Carelinks. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.17/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/services.js" defer></script>
+</body>
+</html>
